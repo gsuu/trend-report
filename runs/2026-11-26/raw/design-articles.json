@@ -1,0 +1,913 @@
+[
+  {
+    "title": "디자인 시스템이 있는데도 화면은 왜 제각각일까?",
+    "link": "https://toss.tech/article/loan_review",
+    "pubDate": "Wed, 25 Nov 2026 08:06:00 GMT",
+    "content": "복잡한 업무 툴의 화면이 제각각이 된 이유를 찾고, 일관성을 만들어 간 과정을 소개합니다.",
+    "image": "",
+    "valueTags": [
+      "design_system"
+    ],
+    "source": "Toss Tech (Design tag)",
+    "sourceUrl": "https://toss.tech/",
+    "sourceRole": "official",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_uiux_case",
+    "topics": [
+      "Toss",
+      "Design System",
+      "Service Design"
+    ]
+  },
+  {
+    "title": "디자인 시스템 만들던 디자이너가 3D 그래픽을 그린다면",
+    "link": "https://toss.tech/article/bankbook_graphic",
+    "pubDate": "Fri, 20 Nov 2026 08:34:00 GMT",
+    "content": "통장 개설 UI를 그리면서 AI와 함께 상상의 폭을 넓혀 본 과정을 소개합니다.",
+    "image": "",
+    "valueTags": [
+      "look_and_feel",
+      "motion_interaction",
+      "korean_uiux_case",
+      "design_system",
+      "design_ai_workflow"
+    ],
+    "source": "Toss Tech (Design tag)",
+    "sourceUrl": "https://toss.tech/",
+    "sourceRole": "official",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_uiux_case",
+    "topics": [
+      "Toss",
+      "Design System",
+      "Service Design"
+    ]
+  },
+  {
+    "title": "AI 에이전트에게 기억을 심어주기",
+    "link": "https://pxdstory.tistory.com/1932",
+    "pubDate": "Thu, 26 Nov 2026 07:50:11 +0900",
+    "content": "들어가며 요즘 AI 코딩 에이전트들도 세션 안에서는 대화 맥락을 잘 붙잡고 있고, 최근엔 프로젝트 파일이나 이전 대화 일부를 요약해 다음 세션에 넘겨주는 기능도 하나둘 생기고 있습니다. 그런데 실제로 매일 써보면 이런 지점에서는 여전히 아쉬움이 남습니다. 어제 분명히 \"이 프로젝트는 FastAPI + asyncpg로 간다\"고 정해놨는데, 오늘 새 세션을 열면 그 결정을 다시 설명해야 하는 경우가 많다 어떤 버그를 30분 걸려 해결했는데, 다음 주에 비슷한 문제가 또 나오면 그 해결 과정이 자연스럽게 이어지지 않는다 프로젝트가 여러 개인데, 세션을 옮길 때마다 \"지금 이거 어떤 프로젝트였지?\"부터 다시 맞춰야 한다 즉 지금의 에이전트들이 \"완전히 기억을 못 한다\"기보다는, 세션을 넘어서는 장기 기억이나 여러 세션·프로젝트 간의 기억 공유까지는 아직 손이 잘 안 닿는 영역이라는 느낌이었습니다. 이 부분을 좀 더 채워보고 싶어서 Hindsight라는 에이전트 메모리 시스템을 Codex에 붙여봤는데, 생각보다 설정 과정에서…",
+    "image": "",
+    "valueTags": [
+      "design_ai_workflow"
+    ],
+    "source": "pxd story",
+    "sourceUrl": "https://story.pxd.co.kr/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_uiux_media",
+    "topics": [
+      "UIUX",
+      "Korean Design",
+      "Case Study",
+      "Design System",
+      "AI Tools"
+    ]
+  },
+  {
+    "title": "알로(Allo), 굵기와 둥글기를 조절하는 무료 UI 서체",
+    "link": "https://designcompass.org/2026/11/26/allo-free-variable-ui-font-josh-puckett/",
+    "pubDate": "Thu, 26 Nov 2026 04:54:35 GMT",
+    "content": "알로는 굵기·둥글기·광학 크기를 조절하는 무료 오픈소스 UI 서체입니다. 구별하기 쉬운 대체 글자와 숫자 기능을 갖췄고, 1.1에서는 필요한 구성만 골라 내려받을 수 있습니다.",
+    "image": "https://designcompass.org/wp-content/uploads/2026/11/Allo-Final-1-web-thumbnail.jpg",
+    "valueTags": [
+      "korean_uiux_case"
+    ],
+    "scraped": true,
+    "source": "Design Compass",
+    "sourceUrl": "https://designcompass.org/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "삼성 One UI 9.5, 카메라 주변으로 옮긴 실시간 알림 테스트",
+    "link": "https://designcompass.org/2026/11/26/samsung-one-ui-9-5-now-bar-live-notifications-redesign/",
+    "pubDate": "Thu, 26 Nov 2026 04:54:35 GMT",
+    "content": "삼성 One UI 9.5 개발 화면에서 실시간 알림이 전면 카메라 주변으로 이동했습니다. 활동 전환도 상하에서 좌우 스와이프로 바뀝니다. 정식 적용 시점과 기기는 미확정입니다.",
+    "image": "https://designcompass.org/wp-content/uploads/2026/11/Samsung-One-UI-9.5-Final-1-web-thumbnail.jpg",
+    "valueTags": [
+      "korean_reference",
+      "korean_uiux_case"
+    ],
+    "scraped": true,
+    "source": "Design Compass",
+    "sourceUrl": "https://designcompass.org/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "컴퍼스 디자인 시스템 디지털 회원 카드",
+    "link": "https://designcompass.org/2026/11/25/compass-design-system-membership-card/",
+    "pubDate": "Thu, 26 Nov 2026 04:54:35 GMT",
+    "content": "이번 컴퍼스 디자인 시스템 업데이트에서는 멤버를 위한 디지털 회원 카드를 만들었습니다. 컴퍼스의 일원이 되어주신 분들이 소속감을 조금 더 생생하게 느끼셨으면 했습니다. 그래서 가입을 환영하는 인사를 각자의 이름과 회원 번호가 담긴 카드로 건넵니다. 카드 한가운데에는 디자인 나침반의 심벌을 넣었습니다. 오른쪽 위에는 회원 번호를 넣고 아래쪽에는 이름을…",
+    "image": "https://designcompass.org/wp-content/uploads/2026/11/Compass-Membership-Card-Web.jpg",
+    "valueTags": [
+      "layout_pattern",
+      "design_system"
+    ],
+    "scraped": true,
+    "source": "Design Compass",
+    "sourceUrl": "https://designcompass.org/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "‘무엇이 한국적인가’부터 ‘AI 이후’까지... 큐레이터 6인, 한국 디자인 산업을 해부하다",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40828&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 26 Nov 2026 04:54:27 GMT",
+    "content": "- 한국디자인진흥원, 디자인코리아 2026 주제관 연계 토크 〈Code, Log, Typology, AX: 한국의 디자인 산업, 오늘〉 개최 문법·기록·유형·전환 4개 질문으로 주제관 출품작 약 100점 ...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261126085713946_9692.0.jpg",
+    "valueTags": [
+      "korean_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "편리함 넘어 신뢰 목표… 행안부, ‘공공 AI 서비스 UI·UX 가이드라인’ 배포",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40827&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 26 Nov 2026 04:54:27 GMT",
+    "content": "AI의 역할부터 말투, 정보 입력, 결과 확인 기준과 사례 제시 (자료=행정안전부) 그동안 웹사이트 및 앱 화면과 사용 절차를 국민 중심으로 설계하도록 가이드라인을 제시해 온 행정안전부(이하 행안부)가 ...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261126084945270_602.0.jpg",
+    "valueTags": [
+      "korean_uiux_case",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "일상의 쓰임을 바꾸는 일본 디자인 스튜디오 TENT, ‘디자인코리아 2026’ 참가",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40826&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 26 Nov 2026 04:54:27 GMT",
+    "content": "도마로도 쓰는 접시, 책을 읽던 페이지에 꽂아 세워둘 수 있는 북마크 등 익숙한 물건에 새로운 쓰임을 더해 온 일본 디자인 스튜디오 TENT(텐트)가 11월 25일부터 29일까지 서울 코엑스 B홀에서 열리는 ‘...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261126082755943_5054.0.jpg",
+    "valueTags": [
+      "korean_reference"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "기술이 기분 좋은 일상이 되는 순간… ‘디자인코리아 2026’ 개막",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40825&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 26 Nov 2026 04:54:27 GMT",
+    "content": "산업통상부가 주최하고 한국디자인진흥원이 주관하는 ‘디자인코리아 2026’이 25일 개막했다. 강윤주 한국디자인진흥원장(가운데)을 비롯해 김의중 산업통상부 제조산업정책국장(앞줄 왼쪽 세 번째), 임문영 국회의...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261126082125990_5689.0.jpg",
+    "valueTags": [
+      "korean_reference"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "티오더, ‘2026 구글 애즈 임팩트 어워즈’ 수상",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40824&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 26 Nov 2026 04:54:27 GMT",
+    "content": "성과 데이터 측정 및 개선 역량 입증해 (자료=티오더) 국내 오프라이 데이터 기업 티오더가 ‘구글 애즈 임팩트 어워즈(2026 Google Ads Impact Awards)’에서 ‘데이터 이노베이션’ 부...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261124024241145_4040.0.jpg",
+    "valueTags": [
+      "korean_reference"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "디지털융합디자인 교육 성과 전시…CES 최고혁신상 수상작 등 11건",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40823&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 26 Nov 2026 04:54:27 GMT",
+    "content": "‘디자인코리아 2026’서 UNIST·성신여대·한서대 3개 대학원의 교육·산학 프로젝트 성과 소개 자율주행 대피 유도 시스템 ‘리드웨이’ 등 첨단기술 융합 디자인 선보여 한국디자인진흥원(원장 강윤주, 이하 ...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261124012634371_1754.0.jpg",
+    "valueTags": [
+      "korean_reference"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "두 팔로 물건 옮기는 로봇 유해가스 보는 카메라 디자인코리아 2026에 모인다",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40822&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 26 Nov 2026 04:54:27 GMT",
+    "content": "11월 25~29일 코엑스 ‘디자인코리아 2026’에서 성과관 운영 전국 7개 디자인주도 제조혁신센터 지원기업의 우수제품 23점 전시 한국디자인진흥원(원장 강윤주, 이하 KIDP)은 11월 25일부터 2...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261124012118825_5648.0.png",
+    "valueTags": [
+      "korean_reference"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "서울의 쉼·맛·멋을 여행하다… ‘2026 서울 웰니스 트래블 위크’ 성료",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40821&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 26 Nov 2026 04:54:27 GMT",
+    "content": "서울시가 주최하고 마인드디자인이 기획·운영한 ‘2026 서울 웰니스 트래블 위크(Seoul Wellness Travel Week 2026)’가 10월 29일부터 11월 4일까지 강남구 일대와 ‘서울 웰니스 관광...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261124095130978_2677.0.jpg",
+    "valueTags": [
+      "korean_reference"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "모노타입, 손글씨 폰트 패밀리 Inkwell 확장",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40820&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 26 Nov 2026 04:54:27 GMT",
+    "content": "글로벌 폰트 및 서체 기술 전문 기업 모노타입(Monotype)은 손글씨의 특징을 살린 폰트 패밀리 Inkwell®에 네 가지 새로운 서체 스타일을 추가했다고 밝혔다. INKWELL 서체 새롭게 선보인 ...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261124093737277_4046.0.png",
+    "valueTags": [],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "카카오, 대국민 AI 경진대회 ‘AI TOP 100’ 3기 성료 발표",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40819&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 26 Nov 2026 04:54:27 GMT",
+    "content": "카카오, 대국민 AI 경진대회 ‘AI TOP 100’ 3기 성료 발표 (사진=카카오) 카카오와 과학기술정보통신부(이하 과기부)가 지난 21일 경기도 용인 카카오 AI 캠퍼스에서 대국민 AI 경진대회 ‘A...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261123045800747_2687.0.jpg",
+    "valueTags": [
+      "korean_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "AI가 직접 디자인하는 시대, 어도비 맥스 2026가 내보인 승부수는?",
+    "link": "https://ditoday.com/ai%ea%b0%80-%ec%a7%81%ec%a0%91-%eb%94%94%ec%9e%90%ec%9d%b8%ed%95%98%eb%8a%94-%ec%8b%9c%eb%8c%80-%ec%96%b4%eb%8f%84%eb%b9%84-%eb%a7%a5%ec%8a%a4-2026%ea%b0%80-%eb%82%b4%eb%b3%b4%ec%9d%b8-%ec%8a%b9/",
+    "pubDate": "Thu, 26 Nov 2026 04:54:20 GMT",
+    "content": "어도비가 보여준 AI 에이전트 중심 디자인 패러다임",
+    "image": "https://ditoday.com/wp-content/uploads/2026/11/adobe-max-2026-banner.webp",
+    "valueTags": [
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "DIGITAL iNSIGHT - UIUX",
+    "sourceUrl": "https://ditoday.com/ui-ux/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_uiux_media",
+    "topics": []
+  },
+  {
+    "title": "앤트로픽 &#039;AI 개발 플레이북&#039; 보니, UX 리서치 없었다",
+    "link": "https://ditoday.com/%ec%95%a4%ed%8a%b8%eb%a1%9c%ed%94%bd-ai-%ea%b0%9c%eb%b0%9c-%ed%94%8c%eb%a0%88%ec%9d%b4%eb%b6%81-%eb%b3%b4%eb%8b%88-ux-%eb%a6%ac%ec%84%9c%ec%b9%98-%ec%97%86%ec%97%88%eb%8b%a4/",
+    "pubDate": "Thu, 26 Nov 2026 04:54:20 GMT",
+    "content": "AI 에이전트로 개발하는 시대, UX의 역할은?",
+    "image": "https://ditoday.com/wp-content/uploads/2026/11/article_ux_software_factory_01.webp",
+    "valueTags": [
+      "korean_uiux_case",
+      "design_ai_workflow",
+      "ux_method"
+    ],
+    "scraped": true,
+    "source": "DIGITAL iNSIGHT - UIUX",
+    "sourceUrl": "https://ditoday.com/ui-ux/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_uiux_media",
+    "topics": []
+  },
+  {
+    "title": "💌 디자인 영감 얻어가세요! 포스터 수상작 모음",
+    "link": "https://stib.ee/ulNP",
+    "pubDate": "2026-11-25T12:00:34.640280682+09:00",
+    "content": "#인스타트렌드 #국제포스터 #디자인영감",
+    "image": "",
+    "valueTags": [
+      "visual_trend"
+    ],
+    "scraped": true,
+    "source": "노폴레터 (Notefolio)",
+    "sourceUrl": "https://page.stibee.com/archives/75270/emails",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_newsletter",
+    "topics": [
+      "디자인 트렌드",
+      "타이포그래피",
+      "레퍼런스",
+      "전시·팝업"
+    ]
+  },
+  {
+    "title": "Paris Photo was proof that the future of photography demands we keep publishing",
+    "link": "https://www.itsnicethat.com/features/paris-photo-2026-photobooks-photography-spotlight-231126",
+    "pubDate": "Thu, 26 Nov 2026 04:55:05 GMT",
+    "content": "As we unwind from the visual overwhelm of the fair, It’s Nice That reflects on the importance of the photobook format to tell the most intimate visual stories. Here, we list our bookshelf of highlights from 2026, including Aperture’s Photobook of the Year.",
+    "image": "https://m.itsnicethat.com/original_images/Julie_Joubert_Patria_Nostra_01.jpg?class=w1440",
+    "valueTags": [
+      "look_and_feel",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "It's Nice That",
+    "sourceUrl": "https://www.itsnicethat.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "visual_trend",
+    "topics": []
+  },
+  {
+    "title": "To V or not to V? Base Design refreshes Visa’s global identity with new symbol and typeface",
+    "link": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
+    "pubDate": "Thu, 26 Nov 2026 04:55:05 GMT",
+    "content": "The agency has introduced a standalone V symbol and a bespoke typeface, Visa Sans, developed with Displaay Type Foundry.",
+    "image": "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg?class=w1440",
+    "valueTags": [
+      "look_and_feel",
+      "brand_expression",
+      "visual_reference"
+    ],
+    "scraped": true,
+    "source": "It's Nice That",
+    "sourceUrl": "https://www.itsnicethat.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "visual_trend",
+    "topics": []
+  },
+  {
+    "title": "Casey Roarty is drawn to minimal design, but his graphics for Chicken Shop Date don’t skimp on personality",
+    "link": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
+    "pubDate": "Thu, 26 Nov 2026 04:55:05 GMT",
+    "content": "From chicken shops to cafes, album covers to business cards, this graphic designer maintains a tasteful style that puts clients front and centre.",
+    "image": "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-5.jpg?class=w1440",
+    "valueTags": [
+      "layout_pattern",
+      "look_and_feel",
+      "commerce_design",
+      "design_ai_workflow",
+      "ux_method"
+    ],
+    "scraped": true,
+    "source": "It's Nice That",
+    "sourceUrl": "https://www.itsnicethat.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "visual_trend",
+    "topics": []
+  },
+  {
+    "title": "Enter the Vivid Cereal multiverse: Nika Belskaya’s “Frankenstein” world of graphic storytelling",
+    "link": "https://www.itsnicethat.com/articles/nika-belskaya-vivid-cereal-graphic-design-discover-191126",
+    "pubDate": "Thu, 26 Nov 2026 04:55:05 GMT",
+    "content": "Creating under the alias Vivid Cereal, Georgian artist Nika Belskaya hopes to expand her practise into a multiverse, with references ranging from children’s toys to mycology.",
+    "image": "https://m.itsnicethat.com/original_images/12__NikaBelskaya-Itsnicethat-Feminism.png?class=w1440",
+    "valueTags": [
+      "look_and_feel"
+    ],
+    "scraped": true,
+    "source": "It's Nice That",
+    "sourceUrl": "https://www.itsnicethat.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "visual_trend",
+    "topics": []
+  },
+  {
+    "title": "Together centres Sphere’s identity on the idea of decoding tax law — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/together-centres-spheres-identity-on-the-idea-of-decoding-tax-law",
+    "pubDate": "Thu, 26 Nov 2026 04:54:53 GMT",
+    "content": "Sphere is an AI-native tax engine that handles indirect tax compliance for global businesses across 190 countries and more than 60 tax regimes. The company first asked London-based design firm Together to redesign its website as part of a wider rebrand initiative. The project soon expanded into a broader identity collaboration. “The work they did ended up having a lot of influence,” explains CEO & CFO Nick Rudder. “It became more holistic and influenced positioning, narrative and product design.”",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15590948.jpg",
+    "valueTags": [
+      "web_reference",
+      "look_and_feel",
+      "brand_expression",
+      "korean_uiux_case",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "Saint-Urbain’s identity for Casa Macha began as chilli oil on a desk — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/saint-urbains-identity-for-casa-macha-began-as-chilli-oil-on-a-desk",
+    "pubDate": "Thu, 26 Nov 2026 04:54:53 GMT",
+    "content": "Casa Macha is a brand of salsa macha—a Mexican condiment made from oil, nuts and chillies—that grew from chef and co-founder Alejandro Silva’s interest in a miso peanut recipe. The salsa was bottled in a collaboration with LA clothing brand Brain Dead, and demand continued after his pop-up, Metztli Taqueria, closed. “Our Miso Peanut salsa macha had been developed, tested and built a cult following,” says co-founder Melissa Cohn. Silva was introduced to Saint-Urbain through an existing client; he had been the chef…",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/saint-urbains-identity-for-casa-macha-began-as-chilli-oil-on-a-desk/Casa-Macha-Saint-Urbain-01.jpg",
+    "valueTags": [
+      "look_and_feel",
+      "brand_expression",
+      "promotion_event_design",
+      "korean_uiux_case",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "Teamtailor lets teamwork shape its identity, from wordmark to symbol — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol",
+    "pubDate": "Thu, 26 Nov 2026 04:54:53 GMT",
+    "content": "Since 2013, Teamtailor has created technology for the people responsible for hiring, from recruiters and hiring managers to the teams that they represent. To match its growth from a Swedish start-up into a global business, its in-house team redesigned the identity system – covering the wordmark, typography, colour, imagery and graphic elements, with Ermir Peci as Creative Director. “From the beginning, we saw this as an evolution rather than a reinvention,” he tells us. “Playfulness, warmth and personality were ne…",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15588337.jpg",
+    "valueTags": [
+      "look_and_feel",
+      "brand_expression",
+      "korean_uiux_case",
+      "visual_reference",
+      "design_ai_workflow",
+      "ux_method"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "How Never Thought Studio rebranded an online coffee brand for retail — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/how-never-thought-studio-rebranded-an-online-coffee-brand-for-retail",
+    "pubDate": "Thu, 26 Nov 2026 04:54:53 GMT",
+    "content": "De Koffiejongens first sold its organic coffee online, by subscription, delivering compostable capsules to doormats across the Netherlands. Light pastel colours and kraft paper packaging made the brand recognisable, but when it moved into retail in 2025, the packaging did not change with it. On the shelf, the packs lacked readability, and their soft pastels faded against the dark packaging that dominated the coffee category.",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-never-thought-studio-rebranded-an-online-coffee-brand-for-retail/De-Koffiejongens-Never-Thought-Studio-09.jpg",
+    "valueTags": [
+      "look_and_feel",
+      "brand_expression",
+      "commerce_design",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "How Kateryna Valterson designed YŪRA, a self-initiated matcha brand — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand",
+    "pubDate": "Thu, 26 Nov 2026 04:54:53 GMT",
+    "content": "YŪRA is a self-initiated brand of ceremonial matcha, created by Germany-based brand and graphic designer Kateryna Valterson, who designed its identity, handwritten logotype, packaging, typography and layout.",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/YURA-Kateryna-Valterson-01.jpg",
+    "valueTags": [
+      "layout_pattern",
+      "look_and_feel",
+      "brand_expression",
+      "visual_reference"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "Hochburg brings together pizza and hip-hop in L’Artista’s identity — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity",
+    "pubDate": "Thu, 26 Nov 2026 04:54:53 GMT",
+    "content": "L’Artista is a Neapolitan pizza brand in Stuttgart, Germany, shaped by the personality and social media presence of its Founder & Owner, Nico Zingariello. In 2022, while he was still running L’Artista inside his family’s restaurant, he asked Stuttgart-based design agency Hochburg to create its identity. In 2025, the agency brought that identity into the restaurant he opened in the city centre.",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15587855.jpg",
+    "valueTags": [
+      "look_and_feel",
+      "brand_expression",
+      "visual_reference",
+      "ux_method"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "Omoi’s identity for Eclipse Space looks back to the Apollo programme — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/omois-identity-for-eclipse-space-looks-back-to-the-apollo-programme",
+    "pubDate": "Thu, 26 Nov 2026 04:54:53 GMT",
+    "content": "Eclipse Space designs and builds satellite constellations – groups of satellites working together in orbit – that nations, telcos and operators own outright. The people behind the company had designed, scaled and deployed ‘megaconstellations,’ the largest of these networks, before founding it. Stockholm-based creative studio Omoi was commissioned to create the company’s brand strategy, identity, website, 3D visuals, pitch deck and explainer film.",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15587476.jpg",
+    "valueTags": [
+      "web_reference",
+      "look_and_feel",
+      "brand_expression",
+      "motion_interaction",
+      "korean_uiux_case",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "How Molto Bureau designed the identity of a Saudi perfume house — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/how-molto-bureau-designed-the-identity-of-a-saudi-perfume-house",
+    "pubDate": "Thu, 26 Nov 2026 04:54:53 GMT",
+    "content": "Perfume Palace is a perfume house founded in Saudi Arabia that offers a twist on the region’s perfumery traditions by pairing classic Arabian notes with contemporary compositions. It approached Kyiv-based branding studio Molto Bureau to refresh its identity and packaging, spanning the logotype, label, brand materials and guidelines. The brand needed a cohesive rethinking of its visual language, with the update coming alongside a new batch of bottles. Over the years, the fragrances had built a loyal following, yet…",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-molto-bureau-designed-the-identity-of-a-saudi-perfume-house/Perfume-Palace-Molto-Bureau-02.jpg",
+    "valueTags": [
+      "layout_pattern",
+      "look_and_feel",
+      "brand_expression",
+      "korean_uiux_case",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "Things you’re not supposed to say on LinkedIn",
+    "link": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4",
+    "pubDate": "Wed, 25 Nov 2026 22:34:52 GMT",
+    "content": "What happens to how people write about work when readers can hire (or fire) them? Continue reading on UX Collective »",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "Future-proofing is dead and AI killed it",
+    "link": "https://uxdesign.cc/future-proofing-is-dead-and-ai-killed-it-23368ce3cc02?source=rss----138adf9c44c---4",
+    "pubDate": "Wed, 25 Nov 2026 22:34:12 GMT",
+    "content": "France built the most future-proofed thing on the planet and then opposition circumvented it. We have always tried to build things that outlast whatever comes next. AI makes that impossible. The solution is the opposite of what you think. When creating products, the goal is often to try and future-proof it. Create a tool that won’t be obsolete in a few years. Learn the skill the machines can’t take. Build the architecture flexible enough to survive whatever comes next. Draw the roadmap that still makes sense down…",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case",
+      "design_ai_workflow"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "Futures thinking as an everyday design practice",
+    "link": "https://uxdesign.cc/futures-thinking-as-an-everyday-design-practice-465146ee6db8?source=rss----138adf9c44c---4",
+    "pubDate": "Tue, 24 Nov 2026 22:16:19 GMT",
+    "content": "Revisiting Three Horizons and exploring how we organize for what’s next Illustration created with Gemini Throughout my career, I’ve used design practices to help organizations navigate change and deliver new capabilities and experiences. As a UX community, we’ve developed methods for understanding people’s needs, improving usability, engaging audiences, connecting complex systems, and making better decisions about what new features to build. But as AI reshapes how we design, engineer, and deliver experiences, I be…",
+    "image": "",
+    "valueTags": [
+      "look_and_feel",
+      "korean_uiux_case",
+      "design_ai_workflow",
+      "ux_method"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "Four hidden dimensions of effective teams",
+    "link": "https://uxdesign.cc/four-hidden-dimensions-of-effective-teams-be268c61cf44?source=rss----138adf9c44c---4",
+    "pubDate": "Tue, 24 Nov 2026 22:15:00 GMT",
+    "content": "Company success isn’t about following a magic formula or hacking the corporate game; it’s about using the context and information around us with purpose. Building this simple new tool helped me validate a long-standing personal belief: stop accepting that designers only generate value through “cosmetics.” This year, I had the honor of joining a revolutionary LATAM design convention in Lima, Perú, where I was invited to speak about design and team strategy, two topics I’m most passionate about. Months before the co…",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case",
+      "ux_method"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "If you want to grow beyond Senior Designer, you have to address this one thing",
+    "link": "https://uxdesign.cc/if-you-want-to-grow-beyond-senior-designer-you-have-to-address-this-one-thing-15f94ba5b1f7?source=rss----138adf9c44c---4",
+    "pubDate": "Tue, 24 Nov 2026 22:13:57 GMT",
+    "content": "Why stepping back from the work feels like losing your career, in design and beyond Continue reading on UX Collective »",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "Designing for the AI agent customer",
+    "link": "https://uxdesign.cc/designing-ux-for-agentic-commerce-digital-marketing-for-personal-ai-agents-c8c99e1b0b37?source=rss----138adf9c44c---4",
+    "pubDate": "Tue, 24 Nov 2026 22:11:59 GMT",
+    "content": "Personal AI assistants already compare and buy on your behalf. But the marketing tactics designed to persuade humans don’t work on agents. Continue reading on UX Collective »",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case",
+      "design_ai_workflow",
+      "ux_method"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "The design process is changing. Are we asking the right questions?",
+    "link": "https://uxdesign.cc/the-design-process-is-changing-are-we-asking-the-right-questions-c3c376cb7cb8?source=rss----138adf9c44c---4",
+    "pubDate": "Tue, 24 Nov 2026 22:11:13 GMT",
+    "content": "What happens when the design process itself becomes intelligent? Continue reading on UX Collective »",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "Beyond the craft: Reclaiming Design as a Reflective Practice",
+    "link": "https://uxdesign.cc/beyond-the-pixel-reclaiming-design-as-a-reflective-practice-6f6789acb2bd?source=rss----138adf9c44c---4",
+    "pubDate": "Tue, 24 Nov 2026 22:09:23 GMT",
+    "content": "Why reflective thinking in and on design action, not faster execution, is our real edge in the age of AI. Continue reading on UX Collective »",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case",
+      "design_ai_workflow"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "Meet AI 2027 Conference (Dec 1)",
+    "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+    "pubDate": "Tue, 17 Nov 2026 12:00:00 GMT",
+    "content": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
+    "image": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
+    "valueTags": [
+      "design_system",
+      "design_ai_workflow"
+    ],
+    "source": "Smashing Magazine - UX Design",
+    "sourceUrl": "https://www.smashingmagazine.com/category/ux-design/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "ux_practice",
+    "topics": [
+      "UX",
+      "Design Practice",
+      "Case Study"
+    ]
+  },
+  {
+    "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
+    "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
+    "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
+    "content": "AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.",
+    "image": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg",
+    "valueTags": [
+      "korean_uiux_case",
+      "design_ai_workflow",
+      "ux_method"
+    ],
+    "source": "Smashing Magazine - UX Design",
+    "sourceUrl": "https://www.smashingmagazine.com/category/ux-design/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "ux_practice",
+    "topics": [
+      "UX",
+      "Design Practice",
+      "Case Study"
+    ]
+  },
+  {
+    "title": "Is product design a people industry or a tech industry?",
+    "link": "https://uxdesign.cc/is-product-design-a-people-industry-or-a-tech-industry-b8f9acc8cb6d?source=rss----138adf9c44c---4",
+    "pubDate": "Mon, 23 Nov 2026 22:40:34 GMT",
+    "content": "The field talks about users and hires for prototyping. When money runs short, one half gets treated as optional. Continue reading on UX Collective »",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  }
+]
