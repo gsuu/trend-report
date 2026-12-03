@@ -1,0 +1,750 @@
+[
+  {
+    "title": "디자인 시스템이 있는데도 화면은 왜 제각각일까?",
+    "link": "https://toss.tech/article/loan_review",
+    "pubDate": "Wed, 25 Nov 2026 08:06:00 GMT",
+    "content": "복잡한 업무 툴의 화면이 제각각이 된 이유를 찾고, 일관성을 만들어 간 과정을 소개합니다.",
+    "image": "",
+    "valueTags": [
+      "design_system"
+    ],
+    "source": "Toss Tech (Design tag)",
+    "sourceUrl": "https://toss.tech/",
+    "sourceRole": "official",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_uiux_case",
+    "topics": [
+      "Toss",
+      "Design System",
+      "Service Design"
+    ]
+  },
+  {
+    "title": "디자인 시스템 만들던 디자이너가 3D 그래픽을 그린다면",
+    "link": "https://toss.tech/article/bankbook_graphic",
+    "pubDate": "Fri, 20 Nov 2026 08:34:00 GMT",
+    "content": "통장 개설 UI를 그리면서 AI와 함께 상상의 폭을 넓혀 본 과정을 소개합니다.",
+    "image": "",
+    "valueTags": [
+      "look_and_feel",
+      "motion_interaction",
+      "korean_uiux_case",
+      "design_system",
+      "design_ai_workflow"
+    ],
+    "source": "Toss Tech (Design tag)",
+    "sourceUrl": "https://toss.tech/",
+    "sourceRole": "official",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_uiux_case",
+    "topics": [
+      "Toss",
+      "Design System",
+      "Service Design"
+    ]
+  },
+  {
+    "title": "AI 에이전트에게 기억을 심어주기",
+    "link": "https://pxdstory.tistory.com/1932",
+    "pubDate": "Thu, 26 Nov 2026 07:50:11 +0900",
+    "content": "들어가며 요즘 AI 코딩 에이전트들도 세션 안에서는 대화 맥락을 잘 붙잡고 있고, 최근엔 프로젝트 파일이나 이전 대화 일부를 요약해 다음 세션에 넘겨주는 기능도 하나둘 생기고 있습니다. 그런데 실제로 매일 써보면 이런 지점에서는 여전히 아쉬움이 남습니다. 어제 분명히 \"이 프로젝트는 FastAPI + asyncpg로 간다\"고 정해놨는데, 오늘 새 세션을 열면 그 결정을 다시 설명해야 하는 경우가 많다 어떤 버그를 30분 걸려 해결했는데, 다음 주에 비슷한 문제가 또 나오면 그 해결 과정이 자연스럽게 이어지지 않는다 프로젝트가 여러 개인데, 세션을 옮길 때마다 \"지금 이거 어떤 프로젝트였지?\"부터 다시 맞춰야 한다 즉 지금의 에이전트들이 \"완전히 기억을 못 한다\"기보다는, 세션을 넘어서는 장기 기억이나 여러 세션·프로젝트 간의 기억 공유까지는 아직 손이 잘 안 닿는 영역이라는 느낌이었습니다. 이 부분을 좀 더 채워보고 싶어서 Hindsight라는 에이전트 메모리 시스템을 Codex에 붙여봤는데, 생각보다 설정 과정에서…",
+    "image": "",
+    "valueTags": [
+      "design_ai_workflow"
+    ],
+    "source": "pxd story",
+    "sourceUrl": "https://story.pxd.co.kr/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_uiux_media",
+    "topics": [
+      "UIUX",
+      "Korean Design",
+      "Case Study",
+      "Design System",
+      "AI Tools"
+    ]
+  },
+  {
+    "title": "유튜브 모바일, 반투명 캡슐 UI 비주얼 업데이트",
+    "link": "https://designcompass.org/2026/12/01/youtube-mobile-glass-feed-tabs/",
+    "pubDate": "Thu, 03 Dec 2026 22:04:45 GMT",
+    "content": "유튜브 모바일 앱이 홈 화면 상단에서 현재 보고 있는 피드를 표시하는 방식을 바꿨습니다. 11월 30일 일부 기기에서 확인된 화면을 보면, 유튜브 로고 아래에 홈·구독·음악·라이브 등의 탭이 가로로 놓여 있습니다. 이 가운데 선택한 탭에만 유리처럼 빛나는 캡슐이 나타납니다. 나머지 탭은 배경 없이 글자로 표시합니다. 이전 화면에서는 선택한 항목을 단색…",
+    "image": "https://designcompass.org/wp-content/uploads/2026/12/YouTube-glassy-pill-changes-mobile-1.jpg",
+    "valueTags": [
+      "look_and_feel",
+      "promotion_event_design",
+      "korean_uiux_case",
+      "visual_reference"
+    ],
+    "scraped": true,
+    "source": "Design Compass",
+    "sourceUrl": "https://designcompass.org/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "사운드 아트 코리아, 시그라프 아시아 2026에서 ‘눈 홉뜨기: 미디어 파사드를 위한 제안들’ 개최",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40852&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 03 Dec 2026 22:04:38 GMT",
+    "content": "‘눈 홉뜨기: 미디어 파사드를 위한 제안들’이 12월 2일(수)부터 4일(금)까지 말레이시아 쿠알라룸푸르 컨벤션 센터(KLCC)에서 열리는 ‘시그라프 아시아 2026(SIGGRAPH Asia 2026)’에서 전...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261203024610939_6755.0.jpg",
+    "valueTags": [],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "산타 대감이 추천하는",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40850&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 03 Dec 2026 22:04:38 GMT",
+    "content": "'2026 대한민국 관광기념품 박람회' 개최 (11.20.~11.22.) 전통문화부터 지역 캐릭터까지! 동대문디자인플라자에서 만나는 특별한 '케이-굿즈' 여행을 떠나면 그 지역에서만 만날 수 있는 특별한 기념품을 하나쯤 구매하게 된다. 여행지의 이름이 새겨진 열쇠고리부터 지역의 특산물을 활용한 먹거리까지, 기념품은 여행의 추억을 오래 간직하게 해 주는 소중한 물건이다. 최근에는 관광기념품도 변화하고 있다. 전통 문양을 활용한 문구류부터 지역 캐릭터를 담은 생활용품, 친환경 소재로 만든 공...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261203100553075_9330.0.jpg",
+    "valueTags": [
+      "korean_reference"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "현대자동차 ‘더 뉴 싼타페’ 티저 이미지 최초 공개",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40851&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 03 Dec 2026 22:04:38 GMT",
+    "content": "현대자동차가 싼타페의 새로운 모습을 예고했다. 현대차는 대표 중형 SUV 싼타페의 부분변경 모델인 ‘더 뉴 싼타페(The new SANTA FE)’의 디자인 티저 이미지를 3일(목) 처음으로 공개했다. 현대...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261203024221535_3459.0.png",
+    "valueTags": [],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "TBWA코리아, ‘2026 대한민국광고대상’ 대상 등 7개 상 수상",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40849&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 03 Dec 2026 22:04:38 GMT",
+    "content": "리드볼트 ‘세상과 부딪힐수록’, Film Craft 부문 대상 (자료=TBWA코리아) TBWA코리아는 ‘2026 대한민국광고대상’에서 대상 1개, 금상 2개, 은상 1개, 동상 2개, 특별상 1개 등 7...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261203094322833_50.0.jpg",
+    "valueTags": [
+      "korean_reference"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "일만 하던 산업단지, 쉬고 즐기고 교류하는 공간으로",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40847&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 03 Dec 2026 22:04:38 GMT",
+    "content": "- 12월 1일 대전서 구미·완주·창원 문화선도산단 청년디자인리빙랩 2차년도 결과공유회 개최 - 산업단지 청년·근로자가 제안한 서비스 6개 시범운영 결과 공유 - 문화선도산단 조성 사업 연계 및 다른...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261202093702125_9270.0.png",
+    "valueTags": [
+      "korean_uiux_case"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "KGM, 차세대 플래그십 SUV ‘렉스턴 PHEV’ 외장 디자인 공개",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40846&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 03 Dec 2026 22:04:38 GMT",
+    "content": "KG 모빌리티(이하 KGM)가 내년 1월 출시를 예고한 차세대 플래그십 SUV ‘렉스턴 PHEV(REXTON PHEV)’의 외장 디자인과 일부 사양을 공개했다. KGM ‘렉스턴 PHEV’ 정면 ‘렉스턴 ...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261201111556364_328.0.jpg",
+    "valueTags": [],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "공정위, 애플 ‘AI 기능 부당 광고’ 심의 착수",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40845&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 03 Dec 2026 22:04:38 GMT",
+    "content": "아이폰16 AI 기능 광고서 소비자 기만혐의 (자료=공정위) 공정거래위원회(이하 공정위)가 애플과 애플코리아의 인공지능(AI) 기능 부당 광고 혐의에 대한 심의 절차에 착수했다고 26일 밝혔다. 애플이 ...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261201094657876_1185.0.jpg",
+    "valueTags": [
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "전주 한옥호텔 ‘왕의지밀’과 전통 패턴 브랜드 ‘오우르’의 만남… 로컬 호텔 브랜드 ‘숨’이 잇다",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40844&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 03 Dec 2026 22:04:38 GMT",
+    "content": "전주 한옥호텔 왕의지밀과 전통 패턴 디자인 브랜드 오우르(OUWR)가 손을 잡았다. 로컬 호텔 브랜드 숨(SOOM)이 기획한 이번 협업으로 왕의지밀은 지난 11월 16일부터 호텔에서 오우르의 전통 문양 굿즈를 ...",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261130040201800_3233.0.png",
+    "valueTags": [
+      "brand_expression",
+      "visual_reference"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "‘디자인코리아 2026’토크 「K-디자인 스펙트럼」 개최",
+    "link": "https://www.designdb.com/?menuno=792&bbsno=40843&siteno=15&page=1&order=new&period=&act=view&ztag=rO0ABXQAOTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTk3IiBza2luPSJwaG90b19iYnNfMjAxOSI%2bPC9jYWxsPg%3d%3d&writer=&search_type=&keyword=&key=community&sphereCode=",
+    "pubDate": "Thu, 03 Dec 2026 22:04:38 GMT",
+    "content": "- KIDP·한국디자인사학회, 세대 아우른",
+    "image": "http://www.designdb.com/usr/upload/board_thumb/zboardphotogallery182/20261130021053943_2686.0.jpg",
+    "valueTags": [
+      "korean_reference"
+    ],
+    "scraped": true,
+    "source": "DesignDB - Design News",
+    "sourceUrl": "https://www.designdb.com/?menuno=792",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_media",
+    "topics": []
+  },
+  {
+    "title": "💌 디자이너 승부욕 자극하는 유잼 콘텐츠 모음",
+    "link": "https://stib.ee/SxSP",
+    "pubDate": "2026-12-02T12:00:33.31220419+09:00",
+    "content": "#인스타트렌드 #디자이너 #유잼컨텐츠",
+    "image": "",
+    "valueTags": [
+      "visual_trend"
+    ],
+    "scraped": true,
+    "source": "노폴레터 (Notefolio)",
+    "sourceUrl": "https://page.stibee.com/archives/75270/emails",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "uiux",
+    "area": "design",
+    "category": "kr_design_newsletter",
+    "topics": [
+      "디자인 트렌드",
+      "타이포그래피",
+      "레퍼런스",
+      "전시·팝업"
+    ]
+  },
+  {
+    "title": "Estefan Richter’s geometric experimentations are graphic odes to MetroCards, clocks and missing your cat",
+    "link": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+    "pubDate": "Thu, 03 Dec 2026 22:05:13 GMT",
+    "content": "This graphic designer’s work is all about the transience of everyday objects. He attempts to capture, reinterpret and redesign them before they’re completely phased out.",
+    "image": "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_ClockDesigns-ezgif.com-video-t.gif?class=w1440",
+    "valueTags": [
+      "layout_pattern",
+      "look_and_feel",
+      "korean_uiux_case"
+    ],
+    "scraped": true,
+    "source": "It's Nice That",
+    "sourceUrl": "https://www.itsnicethat.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "visual_trend",
+    "topics": []
+  },
+  {
+    "title": "A poster and a kiss? Studio Vacarme has a “flirtatious” approach to building visual stories",
+    "link": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
+    "pubDate": "Thu, 03 Dec 2026 22:05:13 GMT",
+    "content": "Delicate custom lettering, celestial iconography and dreamlike colour schemes define the Paris-based studio’s visual world",
+    "image": "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-1.jpg?class=w1440",
+    "valueTags": [
+      "look_and_feel",
+      "korean_uiux_case",
+      "visual_reference"
+    ],
+    "scraped": true,
+    "source": "It's Nice That",
+    "sourceUrl": "https://www.itsnicethat.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "visual_trend",
+    "topics": []
+  },
+  {
+    "title": "How can brands authentically invest in creativity? WePresent shares its wisdom through six projects",
+    "link": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
+    "pubDate": "Thu, 03 Dec 2026 22:05:13 GMT",
+    "content": "To celebrate the release of its new book, WePresent’s editor-in-chief Holly Fraser spotlights the creatives it’s supported – from the emerging, to powerhouses like Riz Ahmed and Marina Abramović.",
+    "image": "https://m.itsnicethat.com/original_images/9781580937573.jpg?class=w1440",
+    "valueTags": [
+      "brand_expression",
+      "visual_reference"
+    ],
+    "scraped": true,
+    "source": "It's Nice That",
+    "sourceUrl": "https://www.itsnicethat.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "visual_trend",
+    "topics": []
+  },
+  {
+    "title": "150 years of Iranian graphic design history documented and questioned in one book",
+    "link": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
+    "pubDate": "Thu, 03 Dec 2026 22:05:13 GMT",
+    "content": "Editor and designer Majid Abbasi explores everything from influential magazines and cinema, to the evolution of everyday Iranian design and the impact of the 1979 Islamic Revolution, picking out key designers and works that helped build the nation’s vast visual language.",
+    "image": "https://m.itsnicethat.com/original_images/HERO_Hgh3jgb.png?class=w1440",
+    "valueTags": [
+      "visual_trend",
+      "look_and_feel",
+      "korean_uiux_case",
+      "visual_reference"
+    ],
+    "scraped": true,
+    "source": "It's Nice That",
+    "sourceUrl": "https://www.itsnicethat.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "visual_trend",
+    "topics": []
+  },
+  {
+    "title": "Finance brands are using creative ingenuity to earn our trust, and a bigger share of our wallets",
+    "link": "https://www.itsnicethat.com/articles/pov-finance-brands-need-creativity-to-earn-our-trust-creative-industry-301126",
+    "pubDate": "Thu, 03 Dec 2026 22:05:13 GMT",
+    "content": "Challengers like Klarna and Cash App have changed how finance brands connect with people. As banks and fintechs compete to be the one app we use to spend, save and invest, how a brand looks, sounds and behaves matters more than ever in winning people over and giving them a reason to stay.",
+    "image": "https://m.itsnicethat.com/original_images/POV_54_HERO.png?class=w1440",
+    "valueTags": [
+      "brand_expression",
+      "korean_uiux_case",
+      "visual_reference"
+    ],
+    "scraped": true,
+    "source": "It's Nice That",
+    "sourceUrl": "https://www.itsnicethat.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "visual_trend",
+    "topics": []
+  },
+  {
+    "title": "How Velvele rebranded a Turkish dessert chain of more than 80 branches — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches",
+    "pubDate": "Thu, 03 Dec 2026 22:05:04 GMT",
+    "content": "Bolulu Hasan Usta began in 1982 as a traditional dessert shop in Kemeraltı, one of Turkish city İzmir’s historic neighbourhoods, and later took on café culture as it grew. By the brand’s own account, the taste of its kazandibi – a caramelised milk pudding and one of its signature desserts – travelled beyond the neighbourhood soon after it opened. Today, it has more than 80 branches across Turkey, and almost everyone in the country, across generations and backgrounds, holds a memory of it. Younger audiences, though…",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/Bolulu-Hasan-Usta-Velvele-01.jpg",
+    "valueTags": [
+      "look_and_feel",
+      "brand_expression",
+      "commerce_design",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "How Wedge broke the rules of frozen food branding for Ojalá — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1",
+    "pubDate": "Thu, 03 Dec 2026 22:05:04 GMT",
+    "content": "Ojalá is a frozen food brand of Mexican dishes that are ready in minutes, launched by the family business behind Chef Bombay. “After years of building, we wanted to explore what we could do with another cuisine,” explains Marketing Director Khadija Jiwani. “We saw a lot of opportunity in Mexican frozen food, both in terms of the variety of products available and how they were being made. We wanted to bring the same approach we take with Chef Bombay to Ojalá, making good food from scratch without taking shortcuts.”…",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/Ojala-Wedge-01.jpg",
+    "valueTags": [
+      "look_and_feel",
+      "brand_expression",
+      "korean_uiux_case",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "Mude’s identity for SurrealScapes is made for a tribe of plant nerds — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds",
+    "pubDate": "Thu, 03 Dec 2026 22:05:04 GMT",
+    "content": "SurrealScapes is a Sydney-based landscape design studio run by Managing Director Lucas Bollard and Co-director Alexa Ambrosius, who, while studying horticulture together, found they shared an obsession with plant identification. Its gardens prioritise native plants, chosen for the city’s heat and old, nutrient-poor soil. The pair had already spent about seven years working under the name Succulent Designs Sydney, but when they began developing SurrealScapes, they had little beyond a registered name and a website d…",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-15.jpg",
+    "valueTags": [
+      "web_reference",
+      "look_and_feel",
+      "brand_expression",
+      "korean_uiux_case",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "Office of Overview brands Fermat to frame AI’s role in fashion design — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible",
+    "pubDate": "Thu, 03 Dec 2026 22:05:04 GMT",
+    "content": "The distance between a designer’s sketch and a finished garment is measured in decisions. A change of fabric alters the silhouette. A detail that looks convincing on paper needs to be understood by the person making the sample. Barcelona-based Fermat brings those decisions into a shared AI platform, where fashion teams can turn sketches into realistic renders, explore materials, visualise garments on models and create sample-ready tech packs.",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-00.jpg",
+    "valueTags": [
+      "look_and_feel",
+      "brand_expression",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "The Collected Works put its website on a truck, then made a video game — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/the-collected-works-put-its-website-on-a-truck-then-made-a-video-game",
+    "pubDate": "Thu, 03 Dec 2026 22:05:04 GMT",
+    "content": "To launch its refreshed website, New York City and New Orleans-based design studio The Collected Works rented an LED truck, loaded a reel onto its screens and drove it around Manhattan for eight hours. A film crew followed the truck, and the studio cut the footage into a 90-second film with a voiceover narrator and a bebop jazz soundtrack. Then, it made a video game. OUT OF OFFICE is a free multiplayer arcade driving game inspired by Crazy Taxi, in which players drive the LED truck through the studio’s own version…",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15594618.jpg",
+    "valueTags": [
+      "web_reference",
+      "look_and_feel",
+      "brand_expression",
+      "korean_uiux_case",
+      "visual_reference"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "From a sales job to an eight-figure creative studio: the story behind SLAPS — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/interview/from-a-sales-job-to-an-eight-figure-creative-studio-the-story-behind-slaps",
+    "pubDate": "Thu, 03 Dec 2026 22:05:04 GMT",
+    "content": "SLAPS’ Founder & Chief Creative Officer Sebastien Vandecasteele came to the creative industry from a sales job, and started the independent creative agency from his apartment while working a 9-to-5. With no industry connections, he won his first clients by cold-approaching brands. Built without outside investment, SLAPS is now an eight-figure business with offices in Barcelona, London and New York. In this interview, he talks to us about shooting Kylian Mbappé for Oakley and how a low-budget Wingstop campaign help…",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15593905.jpg",
+    "valueTags": [
+      "look_and_feel",
+      "brand_expression",
+      "promotion_event_design",
+      "korean_uiux_case",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "How Roleplay moved Shuffle’s identity from fintech to hospitality — The Brand Identity – Home of the Greatest in Graphic & Brand Design",
+    "link": "https://the-brandidentity.com/project/how-roleplay-moved-shuffles-identity-from-fintech-to-hospitality",
+    "pubDate": "Thu, 03 Dec 2026 22:05:04 GMT",
+    "content": "Shuffle is an app in the UK whose members pay £2.99 a month to find the best independent restaurants, bars and cafés in their city, then get between 5% and 100% of their bill back at random. On the other side of the business, its Flywheel Funding Model gives independent venues growth capital that is repaid through customer spend. Founded in 2023, Shuffle runs the two as Shuffle Rewards for diners and Shuffle Finance for venues, and has backed more than 250 venues. It is live in Manchester, Liverpool, Glasgow and E…",
+    "image": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15591104.jpg",
+    "valueTags": [
+      "look_and_feel",
+      "brand_expression",
+      "korean_uiux_case",
+      "visual_reference",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "The Brand Identity",
+    "sourceUrl": "https://the-brandidentity.com/",
+    "sourceRole": "inspiration",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "brand_expression",
+    "topics": []
+  },
+  {
+    "title": "Agents: Design Controls",
+    "link": "https://www.framer.com/updates/updates/agents-design-controls",
+    "pubDate": "Thu, 03 Dec 2026 22:05:17 GMT",
+    "content": "Agents: Design Controls",
+    "image": "",
+    "valueTags": [],
+    "scraped": true,
+    "source": "Framer Updates",
+    "sourceUrl": "https://www.framer.com/updates/",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "prototyping",
+    "topics": []
+  },
+  {
+    "title": "How To Prevent Drift in Your Design System",
+    "link": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+    "pubDate": "Thu, 03 Dec 2026 22:05:16 GMT",
+    "content": "Generated code can look right while losing the connections that make a design system maintainable. Here’s how to make sure your agent is using your components the way it should.",
+    "image": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format",
+    "valueTags": [
+      "promotion_event_design",
+      "design_system",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "Figma Blog - Design Systems",
+    "sourceUrl": "https://www.figma.com/blog/design-systems/",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "design_system",
+    "topics": []
+  },
+  {
+    "title": "Missing trash cans, shifting norms",
+    "link": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
+    "pubDate": "Wed, 02 Dec 2026 22:15:36 GMT",
+    "content": "On the expiration date of design, and why we’re asked not to eat while walking Continue reading on UX Collective »",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "Say it out loud: The answer to one of design’s most pressing problems",
+    "link": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+    "pubDate": "Tue, 01 Dec 2026 22:49:53 GMT",
+    "content": "How the ironies of automation are changing design, and how to solve it Continue reading on UX Collective »",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "When GenAIs color brew for color deficiency",
+    "link": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+    "pubDate": "Tue, 01 Dec 2026 11:49:00 GMT",
+    "content": "In this writing, I show how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for… Continue reading on UX Collective »",
+    "image": "",
+    "valueTags": [
+      "look_and_feel",
+      "korean_uiux_case",
+      "design_ai_workflow"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "How to run your job search with Claude Code and MCP",
+    "link": "https://www.intodesignsystems.com/blog/job-search-claude-code-mcp",
+    "pubDate": "Thu, 03 Dec 2026 22:05:17 GMT",
+    "content": "Erica Scolaro built a job agent with Claude Code and the Into Design Systems jobs MCP. It finds Design System roles, rates the fit and drafts emails",
+    "image": "https://www.intodesignsystems.com/blog/og/job-search-claude-code-mcp.jpg",
+    "valueTags": [
+      "korean_uiux_case",
+      "design_system",
+      "design_ai_workflow"
+    ],
+    "scraped": true,
+    "source": "Into Design Systems",
+    "sourceUrl": "https://www.intodesignsystems.com/blog",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "design_system",
+    "topics": []
+  },
+  {
+    "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+    "link": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+    "pubDate": "Thu, 03 Dec 2026 11:49:19 GMT",
+    "content": "We keep a human in the loop so the blame has a body to land on. Usage went up. Trust went down. What actually changed is who we expect to answer when it’s wrong. In 2025, I did a study about where people draw the line with AI. The user research told the story that people were happy to let it assist them, but nervous about letting it decide for them. People’s perspective was that AI could draft an email, suggest a stock, flag an outlier in a document, but the moment it tried to make an actual decision around money…",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case",
+      "design_ai_workflow",
+      "ux_method"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "We’ve designed away the disagreement",
+    "link": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+    "pubDate": "Mon, 30 Nov 2026 22:28:09 GMT",
+    "content": "What happens when algorithms and AI assistants stop challenging the way we think? Continue reading on UX Collective »",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case",
+      "design_ai_workflow"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  },
+  {
+    "title": "What AI is doing to us, How to write skills, Are we building better things",
+    "link": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+    "pubDate": "Mon, 30 Nov 2026 13:57:47 GMT",
+    "content": "Weekly curated resources for designers — thinkers and makers. This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning along the way. In a way, it’s also an evolution of the State of UX we used to publish here on the UX Collective at the end of every year. But now, looking inward. What working with AI is doing to us → Editor picks Are we actually building better things? → The great software bazaar. By Dàniel Dalia Who draws the in-betw…",
+    "image": "",
+    "valueTags": [
+      "korean_uiux_case",
+      "design_ai_workflow"
+    ],
+    "source": "UX Design (Medium)",
+    "sourceUrl": "https://uxdesign.cc/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "uiux",
+    "area": "design",
+    "category": "global_uiux_media",
+    "topics": [
+      "UX",
+      "interaction",
+      "case study"
+    ]
+  }
+]
