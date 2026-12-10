@@ -1,0 +1,2132 @@
+[
+  {
+    "title": "if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계",
+    "link": "https://tech.kakao.com/posts/852",
+    "pubDate": "Tue, 08 Dec 2026 15:00:00 GMT",
+    "content": "if(kakao)26의 기술 세션을 숏츠로 옮기는 과정에서, 구간을 고르고 화면을 만드는 기능에 검토와 수정, 원본 추적, 업로드 확인 절차를 덧붙였습니다. 이 글에서는 그 과정에서 드러난 문제와 설계가 달라진 이유를 소개합니다. 기술 발표의 1분에는 앞뒤 조건이 따라옵니다 컨퍼런스 발표에는 짧게 요약해서 소개하고 싶은 순간이 많습니다. 모델의 성능을 개선한 방법, 시스템을 바꾼 이유, 운영 중 발견한 예상 밖의 제약 같은 이야기입니다. 숏츠로 이런 질...",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Kakao Tech",
+    "sourceUrl": "https://tech.kakao.com/blog/",
+    "sourceRole": "official",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_frontend_blog",
+    "topics": [
+      "Frontend",
+      "Kakao",
+      "Web Platform"
+    ]
+  },
+  {
+    "title": "Collecting Web Behavior Logs at Karrot: Building the KarrotAnalytics Web SDK",
+    "link": "https://medium.com/daangn/collecting-web-behavior-logs-at-karrot-building-the-karrotanalytics-web-sdk-16b483ca404b?source=rss----4505f82a2dbd---4",
+    "pubDate": "Mon, 30 Nov 2026 02:37:30 GMT",
+    "content": "Hi, I’m Mika (Mika.kang), a frontend engineer on Karrot’s Data team. In my last post, Karrot’s User Behavior Logging Platform: Building Event Center , I walked through the conventions we use to organize user behavior logs and how we manage them with an internal tool called Event Center . This is part two. I’ll cover how we extended our app logging system to the web, and the web logging SDK we built along the way. Background Karrot has been an app-first product for a long time, but our web footprint has grown fast.…",
+    "image": "",
+    "valueTags": [],
+    "source": "Daangn Tech",
+    "sourceUrl": "https://medium.com/daangn",
+    "sourceRole": "official",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_frontend_blog",
+    "topics": [
+      "Frontend",
+      "UX Engineering",
+      "Design System",
+      "Daangn"
+    ]
+  },
+  {
+    "title": "당근의 웹 사용자 행동 로그 수집: KarrotAnalytics Web SDK 개발기",
+    "link": "https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-%EC%9B%B9-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%96%89%EB%8F%99-%EB%A1%9C%EA%B7%B8-%EC%88%98%EC%A7%91-karrotanalytics-web-sdk-%EA%B0%9C%EB%B0%9C%EA%B8%B0-6cac42009e9a?source=rss----4505f82a2dbd---4",
+    "pubDate": "Mon, 30 Nov 2026 01:55:43 GMT",
+    "content": "안녕하세요. 당근 데이터가치화팀의 Software Engineer, Frontend로 일하고 있는 미카(Mika.kang)예요. 지난 글 당근의 사용자 행동 로그 관리 플랫폼: 이벤트센터 개발기 에서는 당근의 사용자 행동 로그를 어떤 규칙으로 정리하고, 이벤트센터라는 도구로 어떻게 관리하게 됐는지 소개했어요. 이번 글은 그 두 번째 이야기예요. 앱에서 쓰던 사용자 행동 로그 체계를 웹으로 넓히고, 그 과정에서 만든 웹 로그 수집 SDK를 소개하려고 해요. 배경 당근은 오랫동안 앱 중심 서비스였지만 최근 웹 제품이 빠르게 늘었어요. 부동산, 알바, 중고차, 동네생활, 모임 같은 서비스들을 PC 웹에서도 쓸 수 있게 되었어요. 따로 쌓이던 앱 로그와 웹 로그 당근 웹에서도 사용자 행동 로그는 이미 모으고 있었어요. 외부 서비스를 사용해서 이벤트를 쌓고 분석하고 있었죠. 웹 제품이 몇 개 안 되고 팀마다 따로 보던 때는 이 방식으로 충분했어요. 하지만 웹 제품이 늘면서 앱과 웹을 함께 봐야 하는 경우가 생겼고, 그때마다…",
+    "image": "",
+    "valueTags": [
+      "korean_dev"
+    ],
+    "source": "Daangn Tech",
+    "sourceUrl": "https://medium.com/daangn",
+    "sourceRole": "official",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_frontend_blog",
+    "topics": [
+      "Frontend",
+      "UX Engineering",
+      "Design System",
+      "Daangn"
+    ]
+  },
+  {
+    "title": "Jetpack Compose 기반 커스텀 3D 캐러셀 개발기",
+    "link": "https://d2.naver.com/helloworld/7426315",
+    "pubDate": "2026-12-10T08:26:57.000Z",
+    "content": "Jetpack Compose(안드로이드의 선언형 UI 툴킷)로 가로로 넘기는 목록을 만들 때는 대부분 LazyRow부터 떠올리실 겁니다. 그런데 최근 저희 팀에서 만든 화면 중에는 아무리 고민해도 LazyRow로는 만들 수 없는 UI가 있었습니다. 이 글에서는 그 UI를 커스텀 3D 캐러셀로 직접 만든 경험을 소개하고, 그 과정에서 만난 다음 세 가지 이슈를 어떻게 풀었는지 정리합니다. 드래그하는 동안 매 프레임 바뀌는 값을 '리컴포지션'(상태가 바뀌어 컴포저블 함수가 다시 실행되는 것) 없이 카드 여러 장에 전달하기 y축으로 기울인 카드를 눌렀더니 엉뚱한 카드가 열리는 '3D 터치 판정 버그'(Compose 1.7.0부터) LazyRow 없이 'Paging 3'로 다음 페이지를 불러오기 마지막으로 이 UI를 AI와 함께 만들며 배운 점도 덧붙입니다. ThingsBook과 두 가지 UI ThingsBook은 네이버가 북미를 대상으로 출시한 SNS 서비스입니다. 책이나 영화, 음악 같은 여러 취미를 글감으로 골라 기록…",
+    "image": "",
+    "valueTags": [
+      "ai_coding",
+      "korean_dev"
+    ],
+    "source": "Naver D2",
+    "sourceUrl": "https://d2.naver.com/home",
+    "sourceRole": "official",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_frontend_blog",
+    "topics": [
+      "Frontend",
+      "Naver",
+      "Web Platform"
+    ]
+  },
+  {
+    "title": "Show GN: System Pattern Atlas",
+    "link": "https://news.hada.io/topic?id=38734&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T10:50:18.000Z",
+    "content": "https://news.hada.io/topic?id=38052 ydj515님이 올리신 UI 패턴 사전을 보고, \"시스템 설계쪽에도 비슷한게 있으면 어떨까?\" 하는 생각이 들어서 작업해보았습니다. 엔지니어링 배경이 많지 않으신 분들이 AI를 활용해 작업을 할 때 만나는 다양한 기술적 어려움들을 해결하는데 도움이 되지 않을까 해요. 시스템 설계쪽의 다양한 요소들을 시각적으로 이해하고 싶으신 분들에게도 좋을 것 같습니다. 각 항목별로 간단한 애니메이션과 미리보기를 넣었고.. 문제 상황 -> 해결책 -> 한계 -> 다시 해결책 -> ... 과 같은 식으로, 어떤 …",
+    "image": "",
+    "valueTags": [
+      "ai_coding",
+      "korean_dev"
+    ],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "Show GN: 컷레이어",
+    "link": "https://news.hada.io/topic?id=38733&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T10:27:51.000Z",
+    "content": "동생이 스티커 도안의 재단선을 손으로 그리는 데 두 시간씩 걸리는 걸 보고 만들었습니다. PNG나 PDF를 열면 그림 둘레에 칼선이 생깁니다. 선과 그림 사이의 간격을 mm 단위로 조절하고, 점을 끌어서 선을 다듬을 수 있습니다. 투명 스티커에서 색 잉크 아래에 깔 흰색 인쇄 영역도 따로 만들 수 있습니다. 결과는 칼선·이미지·화이트·절단선을 레이어로 나눈 .ai 파일로 저장합니다. 처음에는 PNG를 .ai로 바꾸는 파이썬 스크립트였습니다. 지금은 Pyodide로 브라우저 안에서 같은 코드를 실행합니다. 그림은 서버로 전송하지 않습니다. PDF는 현재 첫 페이지만 읽습니다. …",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "결국 지능 폭발은 2027년에 일어날 것으로 보임",
+    "link": "https://news.hada.io/topic?id=38731&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T09:39:51.000Z",
+    "content": "AI Futures 연구진은 상당한 의도적 개발 감속이 없다는 조건에서 초인적 AI 연구자(SAR)가 2027년에 등장할 가능성이 높다고 예측을 앞당김 가장 큰 근거는 Anthropic의 AI 연구개발 진전이 과거보다 약 2배 빨라졌다는 METR의 추정이며, 가속분 중 약 80%가 AI 때문이라는 판단을 적용하면 AI 자체의 기여는 약 1.7배 가속에 해당함 전체 진전 속도 1.7배는 연구자 생산성 1.7배보다 훨씬 큰 변화이며, 연구진이 재구성한 AI 2027 시나리오보다 약 5개월 앞선 수준임 단순 외삽과 조건부 모델은 대체로 2027년부터 2028년 중반 사이의 …",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "Neovim 0.13: 다중 커서, Remote-SSH, vim.async",
+    "link": "https://news.hada.io/topic?id=38728&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T09:03:11.000Z",
+    "content": "Neovim 0.13은 실행 중인 인스턴스 연결, 구조화된 비동기 실행, 사용자 동작을 재현하는 다중 커서를 중심으로 편집기와 플러그인 기능을 확장함 :connect 가 Nvim 인스턴스와 Remote-SSH 호스트를 자동 탐색하며, :detach! 를 사용하면 UI가 예기치 않게 닫혀도 편집기를 계속 실행하고 다시 접속할 수 있음 vim.async 는 Lua 코루틴 기반의 구조화된 동시성을 제공하며, 여러 프로세스 대기와 오류 처리, 작업 취소를 표준 라이브러리와 함께 지원함 다중 커서는 사용자 동작을 구조화된 CmdAtom 단계로 여러 위치에 적용하며, 일반/비 …",
+    "image": "",
+    "valueTags": [],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "Meta의 Universal Brain Model: 뇌 측정 장치 5종을 하나의 인코더로 처리, 11만 3천 시간 사전학습",
+    "link": "https://news.hada.io/topic?id=38725&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T07:38:11.000Z",
+    "content": "Universal Brain Model은 EEG, MEG, 두개내 EEG, fMRI, fNIRS를 장치별 입력층과 하나의 공통 인코더로 처리하는 뇌 신호 파운데이션 모델임 11만 3천 시간의 기록으로 가려진 뇌 신호를 복원하고 텍스트, 음성, 이미지, 영상 자극을 예측하도록 사전학습함 74개 과제와 60개 모델을 비교하는 NeuralBench에서 장치별 평가 모두 1위를 기록했으며, 모델 크기와 연산량이 늘수록 성능이 향상됨 현재 xtiny부터 base까지 4개 크기를 공개했으나, v0.1 체크포인트는 전체 사전학습 연구 데이터 중 일부로 학습됨. 업데이트된 체크포인트와 l …",
+    "image": "",
+    "valueTags": [],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
+    "link": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T07:35:11.000Z",
+    "content": "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크를 요구하고, 정부 권한 아래 독립적인 평가와 지속적인 검사를 도입하려 함 기본 규제 대상은 누적 학습 연산량이 10^26회 이상인 모델을 학습했거나 학습 중이며, 계열사 합산으로 최근 12개월간 AI 모델 학습에 1억 달러 이상 지출한 개발사임 프런티어 모델을 미세 조정하거나 증류한 파생 모델도 원칙적으로 프런티어 모델에 해당하며, 해당 모델 제작에 1,000만 달러 이상 쓴 개발사에는 별도의 적용 기준을 둠 모델을 회수할 수 없는 형태 …",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "Show GN: 브라우저에서 AI 에이전트를 직접 만들어보는 Agent Canvas를 만들었습니다",
+    "link": "https://news.hada.io/topic?id=38722&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T06:56:01.000Z",
+    "content": "브라우저는 웹페이지를 보는 것 외에도 자료를 읽고 검색하거나 정보를 비교하고 메일을 작성하는 등 다양한 작업을 처리하는 공간입니다. 이런 작업을 AI 에이전트가 브라우저 안에서 직접 처리할 수 있다면 어떨까 하는 생각에서 시작한 프로젝트입니다. 단순히 웹페이지를 요약하거나 질문에 답하는 기능을 넘어 여러 작업을 블록으로 연결하고 실행할 수 있는 크롬 확장 프로그램 Agent Canvas를 만들었습니다. 예를 들어 페이지를 읽고 필요한 정보를 추출한 뒤 다른 에이전트가 결과를 검토하도록 구성할 수 있습니다. 질문 유형에 …",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "Show GN: Simple Issue Tracker",
+    "link": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T06:16:48.000Z",
+    "content": "직접 만들어 쓰고 있는 이슈 트래커입니다. 완전 무료이고, 개인이든 회사든 마음대로 가져다 쓰고 고쳐 쓰셔도 됩니다. 팔지만 마세요. ^^ 써 보는 방법 서버로: 저장소를 받아 docker compose up --build 하면 웹·API·DB·파일 저장소가 함께 뜹니다. 처음 가입한 계정이 관리자가 되고, 샘플 프로젝트와 안내 문서가 같이 만들어집니다. 서버 없이: macOS·Windows 데스크톱 앱을 설치하고 단독버전을 켜면 가입·로그인 없이 내 컴퓨터에서만 돕니다. https://github.com/TypoStudio/issue-tracker-desktop/releases/latest 무엇이 다른 …",
+    "image": "",
+    "valueTags": [],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "GPUI, 독립 저장소로 분리",
+    "link": "https://news.hada.io/topic?id=38715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T03:32:35.000Z",
+    "content": "Zed의 화면을 그려 온 Rust UI 프레임워크 GPUI가 Zed 저장소에서 분리돼, Apache 2.0 라이선스의 독립 저장소와 새로운 crates.io 릴리스로 제공됨 게임 엔진처럼 GPU 셰이더에 데이터를 공급하는 구조로 설계됐으며, 키 입력에 한 프레임 안에 반응하는 편집기를 만들기 위해 처음부터 개발됨 Zed의 후속 제품인 Delta를 개발하면서 웹으로 이식됐고, 데스크톱 화면을 그리는 동일한 Rust 코드가 WebAssembly로 컴파일돼 브라우저에서도 실행됨 Rust 코딩 에이전트의 발전과 GPUI를 채택하는 팀의 증가가 분리의 계기가 됐으며, 독립 저 …",
+    "image": "",
+    "valueTags": [
+      "web_platform"
+    ],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "AI는 물과 전기를 얼마나 사용할까?",
+    "link": "https://news.hada.io/topic?id=38712&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T02:36:25.000Z",
+    "content": "OpenAI가 2026년 7월 ChatGPT와 Codex의 실제 요청 및 데이터센터 기록을 분석해 질의당 전력, 물 소비량과 배출량을 추산함. 데이터센터의 직접 물 소비와 발전 과정의 간접 물 소비를 함께 측정함 질의당 전력 소비는 중앙값 0.33Wh, 평균 2.9Wh로 나타남. 일부 길고 복잡한 작업이 많은 전력을 사용해 평균을 크게 끌어올림 질의당 물 소비는 데이터센터에서 중앙값 0.002mL, 평균 0.97mL, 미국 시설의 발전 과정에서 별도로 중앙값 0.91mL, 평균 11mL였음. 각 중앙값은 서로 다른 질의에 해당할 수 있어 합산하면 안 됨 분석은 전체 …",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "메타, 개인 AI 에이전트 ‘뮤즈(Muse)’ 한국 출시",
+    "link": "https://news.hada.io/topic?id=38710&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T01:47:02.000Z",
+    "content": "Meta가 12월 10일 개인 AI 에이전트 Muse를 한국에 출시함 iOS와 Android 앱, muse.ai에서 이용할 수 있으며, 기본 기능은 무료이고 유료 구독도 제공 채팅으로 할 일을 맡기면 이메일 작성, 온라인 양식 입력, 상품 가격 비교, 여행 일정 정리 등을 처리함. 오래 걸리는 작업은 앱을 닫아도 계속 진행 한국 출시 파트너로 11번가, 마이리얼트립, 무신사/29CM, 쏘카, 요기요, 지니뮤직, CJ온스타일, CJ올리브영, G마켓이 참여 Spaces에서는 여행 예약 정보와 날짜별 일정을 한곳에서 관리하는 화면처럼, 원하는 기능을 말로 설명해 맞춤 …",
+    "image": "",
+    "valueTags": [
+      "ai_coding",
+      "korean_dev"
+    ],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "mirroir-mcp",
+    "link": "https://news.hada.io/topic?id=38708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T00:30:02.000Z",
+    "content": "Claude Code, Codex, Cursor 같은 에이전트가 Mac의 아이폰 미러링을 통해 실제 아이폰에서 앱을 열고, 화면을 읽고, 탭하거나 글자를 입력 이미 로그인해 둔 앱을 그대로 사용하며, 아이폰에 별도 앱을 설치하거나 개발자 모드를 켤 필요가 없음 기본은 Mac에서 OCR로 화면의 글자와 위치를 파악하고, 필요하면 AI 이미지 인식으로 아이콘과 스위치 상태도 읽음. macOS 26부터는 앱에서 재생되는 음성을 Mac에서 텍스트로 변환 에이전트가 수행한 절차를 SKILL.md로 저장하고, 실행용으로 변환하면 LLM 호출 없이 반복 실행할 수 있음 아 …",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "글항아리 출판사, AI로 번역한 책에 가짜 번역자 표기한 뒤 2번에 걸쳐 공식 사과",
+    "link": "https://news.hada.io/topic?id=38706&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "pubDate": "2026-12-10T00:15:02.000Z",
+    "content": "출판사 글항아리가 콜린 우다드의 『분열하는 미국』을 AI로 초벌 번역한 뒤 가공의 인물을 번역자로 내세워 출간한 일에 대해 사과문을 냄 10월 출간된 이 책의 번역자 ‘김주헌’은 실존하지 않는 인물로, 책에 실린 학력과 기자·편집자 경력도 허위였음 AI 번역 사실은 출간 당시 독자에게 공개되지 않았으며 원저자도 알지 못했음 편집부에서 전문 번역가에게 다시 맡길 것을 제안했지만 받아들여지지 않았으며, 강성민/이은혜 공동대표는 사과문에서 편집부의 문제 제기를 받아들이지 않은 책임은 두 대표에게 있다고 밝힘 글항아리 …",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "GeekNews",
+    "sourceUrl": "https://news.hada.io/",
+    "sourceRole": "reference",
+    "locale": "KR",
+    "audience": "dev",
+    "area": "dev",
+    "category": "kr_dev_curation",
+    "topics": [
+      "Frontend",
+      "AI",
+      "Web Platform",
+      "Tooling"
+    ]
+  },
+  {
+    "title": "Severity filters for GitHub Copilot code review",
+    "link": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+    "pubDate": "Wed, 09 Dec 2026 22:36:10 +0000",
+    "content": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "ai_coding",
+    "topics": [
+      "GitHub",
+      "Copilot",
+      "Actions"
+    ]
+  },
+  {
+    "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+    "link": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+    "pubDate": "Tue, 08 Dec 2026 21:48:06 +0000",
+    "content": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog.",
+    "image": "",
+    "valueTags": [],
+    "source": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "ai_coding",
+    "topics": [
+      "GitHub",
+      "Copilot",
+      "Actions"
+    ]
+  },
+  {
+    "title": "Storybook 11",
+    "link": "https://storybook.js.org/blog/storybook-11/",
+    "pubDate": "Tue, 01 Dec 2026 05:08:08 GMT",
+    "content": "The shared UI workshop for humans and agents",
+    "image": "",
+    "valueTags": [
+      "ai_coding",
+      "design_system"
+    ],
+    "source": "Storybook Blog",
+    "sourceUrl": "https://storybook.js.org/blog/",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "design_system_automation",
+    "topics": [
+      "Storybook",
+      "Component Documentation",
+      "Design Systems"
+    ]
+  },
+  {
+    "title": "What’s new in Svelte: December and November 2026",
+    "link": "https://svelte.dev/blog/whats-new-in-svelte-december-2026",
+    "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+    "content": "I was busy and totally forgot to write November’s newsletter! But don’t you worry... This month’s post will cover two months’ worth of updates 😎 The biggest news came out of Svelte Summit in Ljubljana, where the community celebrated Svelte’s 10th birthday. Rich wrote up the highlights in Celebrating ten years of Svelte - check it out for a cruise through custom renderers, async Svelte, the new DevTools, rsvelte, Storybook and mdsvex 1.0. Below you’ll find everything that shipped since SvelteKit 3: an experimental…",
+    "image": "",
+    "valueTags": [
+      "frontend_framework",
+      "design_system"
+    ],
+    "source": "Svelte Blog",
+    "sourceUrl": "https://svelte.dev/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Svelte",
+      "SvelteKit"
+    ]
+  },
+  {
+    "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+    "link": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+    "pubDate": "Thu, 10 Dec 2026 06:51:01 +0000",
+    "content": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in the GitHub Copilot app appeared first on The GitHub Blog.",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "ai_coding",
+    "topics": [
+      "GitHub",
+      "Copilot",
+      "Actions"
+    ]
+  },
+  {
+    "title": "What's new in Astro",
+    "link": "https://astro.build/blog/whats-new-november-2026/",
+    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+    "content": "November 2026 - Starlight 0.43, conference videos, and more!",
+    "image": "",
+    "valueTags": [
+      "frontend_framework"
+    ],
+    "source": "Astro Blog",
+    "sourceUrl": "https://astro.build/blog/",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Astro",
+      "Islands",
+      "Content Sites"
+    ]
+  },
+  {
+    "title": "Vercel Board now supports MCP Events",
+    "link": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+    "pubDate": "2026-12-09T22:12:00.000Z",
+    "content": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With , an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies.MCP Events An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like , a signed webhook identifies the post without including its text or attachments. The agent can then read the report with , fix…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "The State of Production AI in 2026",
+    "link": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+    "pubDate": "2026-12-09T05:00:00.000Z",
+    "content": "AI Gateway Production Index — 2026 Year in Review In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume. Anthropic received the most spend of any lab on AI Gateway in every month of the year. Between December 2025 and November 2026, spend on Anthropic’s models grew 8x, while it…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Use your AI Gateway credits in Factory",
+    "link": "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
+    "pubDate": "2026-12-09T00:00:00.000Z",
+    "content": "now runs on your credits. , pick a team, and Factory bills every request to that team, with no API key to create or store.FactoryAI GatewaySign in with Vercel Factory's for individual developers covers the connection, and AI Gateway passes through provider pricing with no markup and no platform fee on inference, so you pay only for the tokens you use. Any that supports the is available.Free planmodel on AI GatewayChat Completions API If you skip this during onboarding, finish it later under , then . Only the teams…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Add Vercel CI as a Deployment Check",
+    "link": "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
+    "pubDate": "2026-12-09T00:00:00.000Z",
+    "content": "You can now require tasks to pass before new deployments can be promoted to production.Vercel CI For example, you can that run against new deployments once they are ready. If these tests are required for automatic promotion, your production domains will continue serving their existing versions until the tests pass and the new deployment is promoted.configure end-to-end tests Vercel CI supports checking two requirement types: To get started, , tag the tasks that you want to run with in , and then add Vercel CI to .…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Create custom monitors for Speed Insights and Web Analytics",
+    "link": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+    "pubDate": "2026-12-09T00:00:00.000Z",
+    "content": "Custom monitors for and are now available to Pro and Enterprise teams without an subscription, which these metrics previously required.Speed InsightsWeb AnalyticsObservability Plus A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above your target or page views dropping below their recent baseline. In the dashboard, navigate to , click , choose , and select a Speed Insights or Web Analytics metric for your project.Settings > AlertsAdd Mon…",
+    "image": "",
+    "valueTags": [
+      "web_platform",
+      "performance"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Speed Insights now filters bots with Vercel Bot Management",
+    "link": "https://vercel.com/changelog/speed-insights-now-filters-bots-with-vercel-bot-management",
+    "pubDate": "2026-12-08T22:40:00.000Z",
+    "content": "now uses to identify and exclude bot traffic that previously counted toward your Core Web Vitals.Speed InsightsVercel Bot Management Your measures how your site performs for the people who visit it. The old filter checked each user agent against a list of known bots. If it missed a search crawler, the crawler’s load times could change your score even when performance for visitors stayed the same.Real Experience Score Speed Insights now uses the same detection as the to recognize crawlers and headless browsers.Verc…",
+    "image": "",
+    "valueTags": [
+      "web_platform",
+      "performance",
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Giving new grads tokens to build the future",
+    "link": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+    "pubDate": "2026-12-08T21:34:00.000Z",
+    "content": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting impact. AI is one of the most transformative technologies in history, and they will be the first people to start their careers with the full power of agents at their fingertips. Those of us who came of…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel Toolbar now supports custom commands",
+    "link": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+    "pubDate": "2026-12-08T16:25:00.000Z",
+    "content": "You can now add custom commands to the .Vercel Toolbar Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors and external collaborators don't see them. Add the package and define a command with the hook from or use from outside React. @vercel/toolbaruseCommand@vercel/toolbar/reactcreateCommand@vercel/toolbar…",
+    "image": "",
+    "valueTags": [
+      "frontend_framework"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Workflow SDK adds durable rate limits",
+    "link": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+    "pubDate": "2026-12-08T01:00:00.000Z",
+    "content": "The now has , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together.Workflow SDKexperimental_rateLimit() The most common use case is keeping your calls to an API under that API's own rate limit. Call in a workflow before the step that makes the call. A call whose slot is free resolves at once.experimental_rateL…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Gemini Nano Banana 3 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+    "pubDate": "2026-12-08T00:00:00.000Z",
+    "content": "from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use or in to receive the generated image as a file.Gemini Nano Banana 3AI SDKgenerateTextstreamText Set the output size (, , or ) and aspect ratio in a image entry. For a transparent background, add to the same entry, and the model returns a PNG with an alpha channel. The model reasons about the prompt before it generates th…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Muse Ember 1.1 now available on AI Gateway for free",
+    "link": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+    "pubDate": "2026-12-08T00:00:00.000Z",
+    "content": "from , previously available in stealth as , is now available on , free to use through Tuesday, December 15.Muse Ember 1.1MetaAI Gatewaystealth/tinsel-alpha It is the next release of Meta's small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents run throughout a session. Muse Ember 1.1 handles repeated coding subtasks and sequential , including CI triage, reading files, making targeted edits, running tests, and carrying tool results across multi-step automation workf…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+    "link": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+    "pubDate": "2026-12-07T05:00:00.000Z",
+    "content": "You can now stream the desktop of a to your browser or chat client with , an open-source tool from Vercel Labs. Vercel Sandboxscreen-relay Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it with the screen-relay CLI, or work alongside your agent in the sandbox. Install the 4.12.0 or later and sign in with . Then create a sandbox from the prebuilt screen-relay image:Sandbox CLIsandbox logi…",
+    "image": "",
+    "valueTags": [
+      "web_platform",
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Amazon Ergo 1.0 is now available in Token Pass",
+    "link": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+    "pubDate": "2026-12-04T21:22:00.000Z",
+    "content": "is a featured model in . Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention.Amazon Ergo 1.0Vercel Token Pass Token Pass is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit to use in any coding agent or app connected to , including , Claude Code, Codex, Cline, and OpenCode, as well as apps you build with the AI SDK. Usage draws down credit at the model’s list price, so the same $30 buys 5x…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel Drives now supports named snapshots",
+    "link": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+    "pubDate": "2026-12-04T20:00:00.000Z",
+    "content": "You can now create named snapshots of a . Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the snapshot in multiple sandboxes at once, or fork it into a new writable drive to continue from that point.Vercel Drive Until now, a drive snapshot lasted only as long as the sandbox that mounted it. still works that way.drive.snapshot() With Vercel CLI 68.3.0 or later, run: Update and for TypeScript, or and for Python, then run:@verc…",
+    "image": "",
+    "valueTags": [
+      "javascript_ts"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Elastic build machines can now select a 14 vCPU machine",
+    "link": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+    "pubDate": "2026-12-04T18:00:00.000Z",
+    "content": "are no longer limited to the fixed .Elastic build machinesStandard, Enhanced, and Turbo machine types Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets Elastic fit each workload more closely to balance build performance and cost. No action is required. This size is automatically considered in your project's next Elastic decision. Build CPU-minute is unchanged, starting at $0.0035 per CPU minute.pricing Learn m…",
+    "image": "",
+    "valueTags": [
+      "performance"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel CLI supports OIDC token exchange",
+    "link": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+    "pubDate": "2026-12-04T14:50:00.000Z",
+    "content": "You can now exchange OIDC tokens from trusted workloads, including , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs).GitHub workflows Your team's OIDC policies control what these tokens can do, not a specific team member or their role, and each token grants only what its policy allows. We recommend migrating CI/CD workflows from PATs to OIDC. Some CLI commands still require a user token. Ge…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "shadcn@4.24.1",
+    "link": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.1",
+    "pubDate": "2026-12-04T12:07:21.000Z",
+    "content": "Patch Changes #12964 40533c6 Thanks @shadcn! - Fix import rewriting for projects whose alias root isn't src/ (e.g. @/* -> resources/js/*), and keep exact path matches over same-named files. Updated dependencies [40533c6]: @shadcn/registry@0.3.1",
+    "image": "",
+    "valueTags": [],
+    "source": "shadcn/ui Releases",
+    "sourceUrl": "https://github.com/shadcn-ui/ui/releases",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "design_system_automation",
+    "topics": [
+      "shadcn/ui",
+      "Component Library",
+      "AI Components"
+    ]
+  },
+  {
+    "title": "@shadcn/registry@0.3.1",
+    "link": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.1",
+    "pubDate": "2026-12-04T12:07:18.000Z",
+    "content": "Patch Changes #12964 40533c6 Thanks @shadcn! - Fix import rewriting for projects whose alias root isn't src/ (e.g. @/* -> resources/js/*), and keep exact path matches over same-named files.",
+    "image": "",
+    "valueTags": [],
+    "source": "shadcn/ui Releases",
+    "sourceUrl": "https://github.com/shadcn-ui/ui/releases",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "design_system_automation",
+    "topics": [
+      "shadcn/ui",
+      "Component Library",
+      "AI Components"
+    ]
+  },
+  {
+    "title": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3",
+    "link": "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "content": "can now deliver all seven of its data types directly to without an additional forwarder. Previously, only Audit Logs supported S3 as a destination.Vercel DrainsAmazon S3 The seven data types are: The setup is keyless: Vercel sends data to your S3 bucket by assuming a scoped IAM role through AWS STS, so you keep ownership of the bucket, grant write access only to the path you configure, and never have to share or rotate access keys. S3 buckets provisioned through the can be used as Drain destinations directly as we…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+    "link": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "content": "is now available on as a stealth preview, free to use during the stealth period. It is a small and capable model built for scalable coding and agent workflows, focused on repeated coding subtasks and tool calling.Tinsel AlphaAI Gateway For multi-model workflows, use a larger reasoning model to plan and handle complex work while Tinsel Alpha takes on focused edits, tool calls, and checks. Alongside coding and agent tasks, it also supports document summarization and extraction. Tinsel Alpha does not support Zero Dat…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel Sandbox now supports Arm®",
+    "link": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "content": "now supports in public beta in the region. You can use container images without cross-building for , or run Arm-based binaries directly.Vercel Sandboxarm64iad1linux/arm64amd64 Pass when creating a sandbox. The default stays for compatibility.architecture: \"arm64\"amd64 The , , , and now include builds. To use your own image, build it for and push it to .universalnodepythonubuntuarm64linux/arm64Vercel Managed ImagesVercel Container Registry Update your or to the latest version.Sandbox SDKCLI Read the to create your…",
+    "image": "",
+    "valueTags": [
+      "javascript_ts"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel Connect adds Jira webhook events",
+    "link": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "content": "now supports webhook triggers for . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project.Vercel ConnectJira Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project versions. Normally, webhooks stay active in Jira for only 30 days, but Connect uses your token to renew them automatically. To enable triggers from the CLI, pass your Jira site ID, JQL filter, and events in a file with , then attach a project to receive them. Run to s…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel CDN adds cache bypass rules for frameworks",
+    "link": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+    "pubDate": "2026-12-03T18:08:00.000Z",
+    "content": "Frameworks can now add rules that serve or bypass a cached page based on headers from the request, the cached response, or both. afterCacheBypass Bypass rules are set through the , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and caching.Build Output API Vercel checks the rules in order. If a rule matches, Vercel bypasses the cache and invokes the function, and the response is served with . If no rule matches, Vercel serves the cached page. Rules ap…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Builds now initialize up to 14s faster",
+    "link": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+    "pubDate": "2026-12-03T11:52:44.606Z",
+    "content": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 improving most at 14s faster. Two examples from real builds, measured before and after the change: Learn more in the .build cache documentation Read more A small Python backend: build initialization is no…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "shadcn@4.24.0",
+    "link": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0",
+    "pubDate": "2026-12-03T09:36:57.000Z",
+    "content": "Minor Changes #12942 05e7346 Thanks @shadcn! - Add UI SDK as a base option (ui-sdk) for init, add and presets. Patch Changes Updated dependencies [05e7346]: @shadcn/registry@0.3.0",
+    "image": "",
+    "valueTags": [],
+    "source": "shadcn/ui Releases",
+    "sourceUrl": "https://github.com/shadcn-ui/ui/releases",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "design_system_automation",
+    "topics": [
+      "shadcn/ui",
+      "Component Library",
+      "AI Components"
+    ]
+  },
+  {
+    "title": "@shadcn/registry@0.3.0",
+    "link": "https://github.com/shadcn-ui/ui/releases/tag/%40shadcn%2Fregistry%400.3.0",
+    "pubDate": "2026-12-03T09:36:54.000Z",
+    "content": "Minor Changes #12942 05e7346 Thanks @shadcn! - Add UI SDK as a base option (ui-sdk) for init, add and presets.",
+    "image": "",
+    "valueTags": [],
+    "source": "shadcn/ui Releases",
+    "sourceUrl": "https://github.com/shadcn-ui/ui/releases",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "design_system_automation",
+    "topics": [
+      "shadcn/ui",
+      "Component Library",
+      "AI Components"
+    ]
+  },
+  {
+    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+    "link": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+    "pubDate": "2026-12-03T05:00:00.000Z",
+    "content": "On December 2, the NSA to accelerate industry-wide movement to post-quantum cryptography.issued guidance The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already deployed protections that follow NSA best practices: Still, preparation for a post-quantum future is a priority, and we are already taking steps to ensure our customers’ workloads stay safe. We are moving…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "AI SDK 7.1",
+    "link": "https://vercel.com/blog/ai-sdk-7-1",
+    "pubDate": "2026-12-03T00:00:00.000Z",
+    "content": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process workflows as a single run. AI SDK 7.1 adds control and durability across 9 categories: AI SDK also moves to a fixed : monthly minor releases and one major r…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Qwen4-35B-A3B now available on AI Gateway",
+    "link": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
+    "pubDate": "2026-12-03T00:00:00.000Z",
+    "content": "is now available on AI Gateway. It is the first open-weight model in the Qwen4 series, released under Apache 2.0: a mixture-of-experts model with 35B total parameters and about 3B active per token, built on the same architecture and training techniques as Qwen4-Max.Qwen4-35B-A3B from Alibaba The model takes text, image, and video input with a 1M-token context window. Its hybrid of linear and sparse attention keeps long inputs fast to process and their cache small, which suits long documents, large codebases, and l…",
+    "image": "",
+    "valueTags": [
+      "performance",
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "MAI-Transcribe-2.5 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+    "pubDate": "2026-12-03T00:00:00.000Z",
+    "content": "from Microsoft AI is now available on for transcribing recorded audio.MAI-Transcribe-2.5AI Gateway It processes an hour of audio in under six seconds across 65 languages, with speaker diarization for multi-speaker recordings such as meetings, interviews, and support calls, and support for up to 10,000 custom keywords per request for domain-specific terms like product, medical, legal, or customer names. On independent benchmarks, MAI-Transcribe-2.5 ranks #1 on FLEURS across 64 languages, #1 on David AI's multilingu…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "MiniMax M4 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+    "pubDate": "2026-12-03T00:00:00.000Z",
+    "content": "is now available on AI Gateway. It is MiniMax's new flagship, an open-weight multimodal reasoning model for coding and computer-use agents.MiniMax M4 Compared with earlier MiniMax models, M4 is a much larger model at 3T parameters and improves long-horizon coding. M4 also brings efficiency improvements. It activates only a small share of its total parameters for each token, so inference stays efficient for a model of its size. A new image encoding turns each image into fewer visual tokens, which lowers input token…",
+    "image": "",
+    "valueTags": [
+      "performance",
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel MCP can now run AI Gateway models",
+    "link": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+    "pubDate": "2026-12-02T17:46:00.000Z",
+    "content": "You can now use to run models directly from your agent.Vercel MCPAI Gateway Vercel MCP adds four tools: Your agent can chain the tools in one session, such as generating images and then scoring them with a decision call. Try a prompt like this: The tools authenticate with your existing Vercel MCP sign-in, so you don't need a separate API key. Usage comes out of your team's AI Gateway credits. To get started, add Vercel MCP to your AI clients (e.g., Claude Code) across all your projects: Read the to learn more.Verc…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Monitor MCP servers in Vercel Observability",
+    "link": "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
+    "pubDate": "2026-12-02T13:00:00.000Z",
+    "content": "You can now monitor Model Context Protocol (MCP) servers in . This is available in public beta on Hobby, Pro, and Enterprise plans.Vercel Observability Previously, traffic to an MCP route such as appeared only as standard HTTP requests, where a response can return HTTP 200 even when a tool call fails. The new tab in project tracks tool call volume, failure reasons, P50/P75/P95 latency, and client usage, with links from every chart and table row to the matching traces. We use it to monitor Vercel MCP, which handles…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Flint v1.1 now available on AI Gateway for free",
+    "link": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "content": "from Recursive is now available on for free, replacing .Flint v1.1AI Gatewayrecursive/flint-v1 Flint v1.1 is an updated release of Recursive's open-weight mixture-of-experts model for coding agents (39.8B total parameters, 2.5B active per token), built to investigate codebases, fix bugs, implement features, and write tests. Compared with Flint v1, the update improves terminal tasks, MCP tool use, and cross-harness generalization. It calls tools more reliably across harnesses, as well as custom tool schemas, with f…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Fish Audio S3 Pro and Transcribe 2 Pro now available on AI Gateway for free",
+    "link": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "content": "text-to-speech model and speech-to-text model are now available on AI Gateway.Fish Audio's S3 ProTranscribe 2 Pro Both models are free through December 31. S3 Pro is Fish Audio's text-to-speech model for voice agents, with lower latency and more natural, accurate speech than its S2 models. It works with the same Fish Audio voices as earlier models. Text is measured in UTF-8 bytes, so characters outside ASCII, such as Japanese or accented letters, count as more than one character. Generate spoken audio from text wi…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "SubQ Savant 1.4 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "content": "is now available on AI Gateway.SubQ Savant 1.4 from Subquadratic SubQ Savant 1.4 is a long-context reasoning model with a 4M-token context window, the largest on AI Gateway at launch and about twice the next largest. That is enough to send a full codebase, a large contract set, or a long research archive in one request instead of chunking it or building a retrieval pipeline. The model accepts images and PDFs as well as text, so documents can go in as files. is implicit, so repeated requests over the same material…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel CI now supports public GitHub repositories",
+    "link": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+    "pubDate": "2026-12-01T20:13:00.000Z",
+    "content": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In , tag the tasks you want to run in Vercel CI:turbo.json On each push, Vercel CI runs affected, uncached tasks tagged and any dependencies they need. It reuses cached results and skips unaffected tasks.ci For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise run with the repository’s CI permissions.…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Streamlined domain setup and overview page",
+    "link": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+    "pubDate": "2026-12-01T19:24:00.000Z",
+    "content": "When you add a domain in the Vercel dashboard, it now opens on an Overview page that guides you through setup. Connect the domain to a project or set up Vercel DNS, and the page shows the DNS records or nameservers to set at your provider. Once a domain is configured, its Overview page charts requests, error rate, and latency for the last 12 hours, and lists the domain's details and connected projects. DNS records, certificates, and nameservers now each have their own tab. Add or buy a domain from the to get start…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+    "link": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+    "pubDate": "2026-12-01T13:00:00.000Z",
+    "content": "now supports via Claude-issued Enterprise-managed Authentication (EMA).Vercel MCPClaude auto-connect Previously, Claude users were required to sign in and authenticate Vercel individually. Now an admin can connect Vercel once for an entire Claude organization, giving eligible members access to Vercel MCP automatically. Once added, confirmed Vercel team members whose primary or verified secondary email matches their Claude account are connected to Vercel MCP automatically in Claude. Claude signs an identity asserti…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+    "link": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+    "pubDate": "2026-12-01T08:00:00.000Z",
+    "content": "Teams that bring their own provider keys (BYOK) on can now fall back to their own keys instead of Vercel keys.AI Gateway By default, if a request on your provider keys fails, AI Gateway retries it on Vercel keys. You can now turn off fallback to Vercel keys so that failed requests retry only on your own keys. You can now choose to use your own keys for fallback requests. For teams with strict compliance requirements, such as HIPAA, or provider agreements that keep all usage on their own accounts, this lets them us…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "GLM 5.4 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "content": "is now available on AI Gateway. It is Z.ai's new flagship model for coding and agentic work, and the first GLM model built on a Loop Transformer architecture.GLM 5.4 from Z.ai GLM 5.4 is available on AI Gateway with . Use the team-wide ZDR setting to route requests only to ZDR providers.Zero Data Retention The Loop Transformer runs a shared block of layers twice per forward pass, so the model reasons more deeply without adding parameters. Z.ai reports that part of the reasoning moves from visible thinking tokens i…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Security Review now supports Deep Scans",
+    "link": "https://vercel.com/changelog/vercel-security-deep-scans",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "content": "Vercel Security Review can now run Deep Scans, which review your entire codebase for vulnerabilities. Scans can be run on a repository or project. A Deep Scan snapshots your default branch, splits the code that can run into partitions, and reviews each partition with its own Security Review agent. Agents run in parallel and read each file’s commit history, so they can catch changes like a removed authorization check. They analyze source only and never run your code. Preparing a scan plans the partitions and estima…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Ergo 1.0 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "content": "is now available on AI Gateway. Ergo 1.0 from Amazon Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support triage. The model always reasons before…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel Egress Firewall is available in private beta",
+    "link": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "content": "is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes.Vercel Egress Firewall With Egress Firewall, teams can: Egress Firewall also integrates with Secure Compute, allowing you to selectively route outbound traffic through your dedicated network. Join the to get early access, or learn more in the .waitlistdocumentation Read more A…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Bring your own backend for Vercel Board",
+    "link": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+    "pubDate": "2026-11-30T21:03:00.000Z",
+    "content": "The SDK and the command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships with the SDK.Vercel Boardvercel board Mount the board on an API route with . It requires a blob store for files. keeps files in a private Vercel Blob store, up to 100 MB each. runs the board's timers, like scheduled messages, on Vercel Queues.postgres()vercelBlob()vercelQueues() Mount the scheduler in a route of its own, and tr…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+    "link": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+    "pubDate": "2026-11-30T05:00:00.000Z",
+    "content": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. From a project directory linked with , run:vercel link Each command supports for structured output.--json lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on or off, and change actions for individual rule groups. On Pro, the OWASP Core Ruleset requires a .vercel firewall managed-rulesetsPriority project Changes are staged as drafts. Review them with ; makes…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel Connect adds a managed AWS connector",
+    "link": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "content": "now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key.Vercel Connect At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events. Add an SNS topic to a connector's allow…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Vercel Sandbox adds session lifecycle webhooks",
+    "link": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "content": "now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup.Vercel Sandbox Subscribe to , , and in your team's . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the stop reason (, , , , or ) and the session's duration, active CPU time, and network transfer.sandbox.session.startedsandbox.sessio…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Step 5 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "content": "is now available on AI Gateway.Step 5 from StepFun Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use as the model name:stepfun/step-5 To use it in Claude Code, Codex, Cursor, and more, install the l…",
+    "image": "",
+    "valueTags": [
+      "performance",
+      "ai_coding"
+    ],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "Centralized firewall management now in public beta",
+    "link": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "content": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the , and they are applied automatically to all projects in a team.Vercel Firewall Previously, shared rules had to be copied into each project. Now you can define rules centrally via the dashboard or CLI, and every project is protected under those policies. Centralized configuration adds a layer of team-level rule management on top of project-level rules. Projects keep their own rules, and centralized…",
+    "image": "",
+    "valueTags": [],
+    "source": "Vercel Blog",
+    "sourceUrl": "https://vercel.com/blog",
+    "sourceRole": "official",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_framework",
+    "topics": [
+      "Next.js",
+      "Vercel",
+      "v0",
+      "AI SDK"
+    ]
+  },
+  {
+    "title": "33 CSS and UI features Chrome shipped in 2026",
+    "link": "https://frontendfoc.us/issues/770",
+    "pubDate": "Wed, 9 Dec 2026 00:00:00 +0000",
+    "content": "🚀 Frontend Focus #​770 — December 9, 2026 | Read on the web 🗓️ CSS Wrapped 2026 Chrome's annual look back at the year in CSS has landed, and it's a big one! Over 30 features have arrived and they're explained here across five categories. It's a great recap of new things gaining support, or already at our disposal, and includes code, demos, and a write-up of everything new, like: Scroll-Triggered Animations — Time-based animations that trigger when crossing a specific scroll offset. Anchor Positioning with transf…",
+    "image": "",
+    "valueTags": [
+      "web_platform",
+      "css_html"
+    ],
+    "source": "Frontend Focus",
+    "sourceUrl": "https://frontendfoc.us/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "newsletter_curation",
+    "topics": [
+      "HTML",
+      "CSS",
+      "Web Platform"
+    ]
+  },
+  {
+    "title": "Why do sites all look the same, and is AI making it worse?",
+    "link": "https://frontendfoc.us/issues/769",
+    "pubDate": "Wed, 2 Dec 2026 00:00:00 +0000",
+    "content": "🚀 Frontend Focus #​769 — December 2, 2026 | Read on the web Creating Bevelled Corners with corner-shape — An informative look at the corner-shape property, already supported in Chromium browsers (and in Firefox 162 Nightly and Safari 27.3 beta), which can unlock some novel UI treatments. An excellent explainer, as always from Josh, complete with demos and snippets. Josh W. Comeau Agents Didn't Clear Your Plate. They Dumped Reviews on It — Your agents write PRs in minutes, then eat your afternoon in review. When d…",
+    "image": "",
+    "valueTags": [
+      "web_platform",
+      "ai_coding"
+    ],
+    "source": "Frontend Focus",
+    "sourceUrl": "https://frontendfoc.us/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "newsletter_curation",
+    "topics": [
+      "HTML",
+      "CSS",
+      "Web Platform"
+    ]
+  },
+  {
+    "title": "7 CSS Features I Use For Writing Concise Code",
+    "link": "https://css-tricks.com/7-css-features-for-concise-code/",
+    "pubDate": "Wed, 09 Dec 2026 15:05:36 +0000",
+    "content": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+    "image": "",
+    "valueTags": [
+      "css_html"
+    ],
+    "source": "CSS-Tricks",
+    "sourceUrl": "https://css-tricks.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "CSS",
+      "HTML",
+      "Frontend Techniques"
+    ]
+  },
+  {
+    "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+    "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+    "pubDate": "Wed, 09 Dec 2026 11:00:00 GMT",
+    "content": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
+    "image": "http://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png",
+    "valueTags": [
+      "design_system"
+    ],
+    "source": "Smashing Magazine",
+    "sourceUrl": "https://www.smashingmagazine.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "Web Design",
+      "Frontend",
+      "UX",
+      "Accessibility"
+    ]
+  },
+  {
+    "title": "Expanded Font Fallbacks",
+    "link": "https://css-tricks.com/expanded-font-fallbacks/",
+    "pubDate": "Wed, 02 Dec 2026 15:03:43 +0000",
+    "content": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right? @font-face { font-family: \"NewFont\"; src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations); font-display: swap; font-weight: 200 700; } It’s declared on … Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+    "image": "",
+    "valueTags": [
+      "css_html",
+      "accessibility"
+    ],
+    "source": "CSS-Tricks",
+    "sourceUrl": "https://css-tricks.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "CSS",
+      "HTML",
+      "Frontend Techniques"
+    ]
+  },
+  {
+    "title": "Issue #641",
+    "link": "https://feedpress.me/link/24028/17555261/issue-641",
+    "pubDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "content": "Learn how to use Style Queries as Conditional Modifiers, how to create stretchy selection indicators, how the CSS random() function works, and more.",
+    "image": "https://css-weekly.com/issues/issue-641/images/cssweekly-issue641-container-style-queries-elastic-ui-clean.jpg",
+    "valueTags": [
+      "css_html"
+    ],
+    "source": "CSS Weekly",
+    "sourceUrl": "https://css-weekly.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "newsletter_curation",
+    "topics": [
+      "CSS",
+      "Design Systems"
+    ]
+  },
+  {
+    "title": "Why ESLint isn't being rewritten in Rust",
+    "link": "https://javascriptweekly.com/issues/814",
+    "pubDate": "Tue, 8 Dec 2026 00:00:00 +0000",
+    "content": "#​814 — December 8, 2026 Read on the Web JavaScript Weekly Why Not Rewrite ESLint in Rust? — As far back as 2021, people have written about Rust being used to 'replace' JavaScript tools, and ESLint's creator keeps getting asked why it hasn't followed suit. He explains that ESLint's plugin ecosystem, its volunteer team, and other things matter more. Nicholas C. Zakas 💡 Nicholas also shares ESLint's modernization plan including built-in TypeScript, an async core, and rules that span multiple files. ChatGPT Can Now…",
+    "image": "",
+    "valueTags": [
+      "javascript_ts",
+      "ai_coding",
+      "tooling"
+    ],
+    "source": "JavaScript Weekly",
+    "sourceUrl": "https://javascriptweekly.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "newsletter_curation",
+    "topics": [
+      "JavaScript",
+      "Frontend Frameworks"
+    ]
+  },
+  {
+    "title": "A month with JavaScript off by default",
+    "link": "https://javascriptweekly.com/issues/813",
+    "pubDate": "Tue, 1 Dec 2026 00:00:00 +0000",
+    "content": "#​813 — December 1, 2026 Read on the Web JavaScript Weekly Which JavaScript Table Library Should You Use? — Needing a table for his dataset service, Rufus spun up nine examples to weigh up his options (one as a plain and eight using libraries like AG Grid and TanStack Table). You can see/play with them all here, as well as see the code and performance results of each when tested with up to 500K rows. Rufus Pollock (DataHub) 💡 Rufus's write-up of the experiment goes into more depth and explains what separated the…",
+    "image": "",
+    "valueTags": [
+      "css_html",
+      "javascript_ts",
+      "performance"
+    ],
+    "source": "JavaScript Weekly",
+    "sourceUrl": "https://javascriptweekly.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "newsletter_curation",
+    "topics": [
+      "JavaScript",
+      "Frontend Frameworks"
+    ]
+  },
+  {
+    "title": "What’s !important Newsletter #23",
+    "link": "https://css-tricks.com/newsletter/whats-important-23/",
+    "pubDate": "Tue, 08 Dec 2026 14:45:43 +0000",
+    "content": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more hopeful than others. And Kevin’s right, there have been many different pathways to learning how to code over the years, and this is just another one. Mine was Myspace. Anyway, regardless of what your front-end learning…",
+    "image": "",
+    "valueTags": [
+      "ai_coding"
+    ],
+    "source": "CSS-Tricks",
+    "sourceUrl": "https://css-tricks.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "CSS",
+      "HTML",
+      "Frontend Techniques"
+    ]
+  },
+  {
+    "title": "How To Make Your Design System Documentation AI-Ready",
+    "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+    "pubDate": "Tue, 08 Dec 2026 10:00:00 GMT",
+    "content": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+    "image": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+    "valueTags": [
+      "ai_coding",
+      "design_system"
+    ],
+    "source": "Smashing Magazine",
+    "sourceUrl": "https://www.smashingmagazine.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "Web Design",
+      "Frontend",
+      "UX",
+      "Accessibility"
+    ]
+  },
+  {
+    "title": "alpha()",
+    "link": "https://css-tricks.com/almanac/functions/a/alpha/",
+    "pubDate": "Tue, 01 Dec 2026 17:39:54 +0000",
+    "content": "The CSS alpha() function takes a relative color and adds transparency to it. alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+    "image": "",
+    "valueTags": [
+      "css_html"
+    ],
+    "source": "CSS-Tricks",
+    "sourceUrl": "https://css-tricks.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "CSS",
+      "HTML",
+      "Frontend Techniques"
+    ]
+  },
+  {
+    "title": "Web Design / Dev Advent Calendars for 2026",
+    "link": "https://adrianroselli.com/2026/12/web-design-dev-advent-calendars-for-2026.html",
+    "pubDate": "Tue, 01 Dec 2026 13:17:30 +0000",
+    "content": "I got another coffee advent calendar. I look forward to failing to taste the things I’m supposed to taste for each day of the month. Otherwise, far more festive color scheme than last year’s all-black box. Web developers around the world have for years given a nod to Saturnalia solstice…",
+    "image": "",
+    "valueTags": [],
+    "source": "Adrian Roselli",
+    "sourceUrl": "https://adrianroselli.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "accessibility",
+    "topics": [
+      "Accessibility",
+      "ARIA",
+      "WCAG"
+    ]
+  },
+  {
+    "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+    "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+    "pubDate": "Tue, 01 Dec 2026 10:00:00 GMT",
+    "content": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+    "image": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
+    "valueTags": [
+      "web_platform"
+    ],
+    "source": "Smashing Magazine",
+    "sourceUrl": "https://www.smashingmagazine.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "Web Design",
+      "Frontend",
+      "UX",
+      "Accessibility"
+    ]
+  },
+  {
+    "title": "translate3d()",
+    "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
+    "pubDate": "Thu, 03 Dec 2026 16:26:16 +0000",
+    "content": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+    "image": "",
+    "valueTags": [
+      "css_html"
+    ],
+    "source": "CSS-Tricks",
+    "sourceUrl": "https://css-tricks.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "CSS",
+      "HTML",
+      "Frontend Techniques"
+    ]
+  },
+  {
+    "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+    "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+    "pubDate": "Mon, 30 Nov 2026 14:51:09 +0000",
+    "content": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements. CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+    "image": "",
+    "valueTags": [
+      "css_html"
+    ],
+    "source": "CSS-Tricks",
+    "sourceUrl": "https://css-tricks.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "CSS",
+      "HTML",
+      "Frontend Techniques"
+    ]
+  },
+  {
+    "title": "AudioEye’s Token-Burning Disability Tax Proposal",
+    "link": "https://adrianroselli.com/2026/12/audioeyes-token-burning-disability-tax-proposal.html",
+    "pubDate": "Mon, 07 Dec 2026 19:20:06 +0000",
+    "content": "Yes, a hyperbolic title. You’ll see AudioEye is not claiming to be a party to this (even if one of its C-level Officers is), it’s not proposing a new tax code, and it’s not the one burning tokens (that would be on end users). Just getting that out of the…",
+    "image": "",
+    "valueTags": [],
+    "source": "Adrian Roselli",
+    "sourceUrl": "https://adrianroselli.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "accessibility",
+    "topics": [
+      "Accessibility",
+      "ARIA",
+      "WCAG"
+    ]
+  },
+  {
+    "title": "Let’s Create random() CSS Shapes",
+    "link": "https://css-tricks.com/random-css-shapes/",
+    "pubDate": "Mon, 07 Dec 2026 15:08:32 +0000",
+    "content": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+    "image": "",
+    "valueTags": [
+      "css_html"
+    ],
+    "source": "CSS-Tricks",
+    "sourceUrl": "https://css-tricks.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "CSS",
+      "HTML",
+      "Frontend Techniques"
+    ]
+  },
+  {
+    "title": "Using light-dark() without getting caught out",
+    "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+    "pubDate": "Fri, 27 Nov 2026 16:01:31 +0000",
+    "content": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well. Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+    "image": "",
+    "valueTags": [
+      "css_html"
+    ],
+    "source": "CSS-Tricks",
+    "sourceUrl": "https://css-tricks.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "CSS",
+      "HTML",
+      "Frontend Techniques"
+    ]
+  },
+  {
+    "title": "Strings in text-overflow: A Win for Truncated Text!",
+    "link": "https://css-tricks.com/css-text-overflow-strings/",
+    "pubDate": "Fri, 04 Dec 2026 14:58:11 +0000",
+    "content": "What does text-overflow: do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+    "image": "",
+    "valueTags": [
+      "css_html"
+    ],
+    "source": "CSS-Tricks",
+    "sourceUrl": "https://css-tricks.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "CSS",
+      "HTML",
+      "Frontend Techniques"
+    ]
+  },
+  {
+    "title": "Falling down the page",
+    "link": "https://patrickbrosset.com/lab/falling-scroll-progress/",
+    "pubDate": "2026-12-08T00:00:00.000Z",
+    "content": "A tiny stick figure falls down the page as you scroll and gets swallowed by a hole. This is an experimental demo that uses SVG, a bunch of CSS math, scroll-driven animations, and the upcoming CSS link-parameters feature. To learn more, read What if your SVG could take arguments?",
+    "image": "",
+    "valueTags": [
+      "css_html",
+      "javascript_ts"
+    ],
+    "source": "Patrick Brosset",
+    "sourceUrl": "https://www.patrickbrosset.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "browser_standards",
+    "topics": [
+      "CSS",
+      "DevTools",
+      "Web Platform",
+      "Edge"
+    ]
+  },
+  {
+    "title": "What if your SVG could take arguments?",
+    "link": "https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments/",
+    "pubDate": "2026-12-07T00:00:00.000Z",
+    "content": "SVG is really cool and can be styled by using CSS. At least, up to a point. When you want to display your SVG by using it as the source of an tag, or as the URL of a CSS background-image property, your styling options become severely limited. Suddenly, your SVG is a black box, a static image which you can't style anymore. But what if that wasn't the case anymore? What if your SVG, no matter how it's being used, could accept arguments from the outside? With link parameters, you can! What are link parameters? Link p…",
+    "image": "",
+    "valueTags": [
+      "css_html"
+    ],
+    "source": "Patrick Brosset",
+    "sourceUrl": "https://www.patrickbrosset.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "browser_standards",
+    "topics": [
+      "CSS",
+      "DevTools",
+      "Web Platform",
+      "Edge"
+    ]
+  },
+  {
+    "title": "Web Weekly #204 (#blogPost)",
+    "link": "https://www.stefanjudis.com/blog/web-weekly-204/",
+    "pubDate": "2026-11-29T23:00:00.000Z",
+    "content": "Guten Tag! Guten Tag! 👋 Have you heard of CSS mixins? Are you interested in using the interestfor attribute? And are you annoyed by Apple's iOS monopoly and would like things to change? Turn on the Web Weekly tune and find some answers below. Enjoy! ::: song by=\"David\" title=\"Ryan Beatty - Phantom\" youtube=\"h5jxwuMbuTY\" It's a smooth Elton John-esque modern easy listening song. ::: Do you want to share your favorite song with the Web Weekly community? Hit reply; there are six more songs left in the queue. If you…",
+    "image": "",
+    "valueTags": [
+      "css_html"
+    ],
+    "source": "Stefan Judis",
+    "sourceUrl": "https://www.stefanjudis.com/",
+    "sourceRole": "reference",
+    "locale": "global",
+    "audience": "dev",
+    "area": "dev",
+    "category": "frontend_practice",
+    "topics": [
+      "JavaScript",
+      "CSS",
+      "Web Platform",
+      "Web Weekly"
+    ]
+  }
+]
